@@ -958,7 +958,7 @@ def en_items(rs):
     for r in rs:
         head = (esc(r['keyword_en']) if r.get('keyword_en')
                 else f'<span lang="ja">{esc(r["keyword"])}</span> (English heading pending)')
-        summ = f'<p class="n" style="margin:2px 0 0;font-size:0.82rem;color:var(--ink-soft)">{esc(r["summary_en"])}</p>' if r.get('summary_en') else ''
+        summ = f'<p style="margin:2px 0 0;font-size:0.82rem;color:var(--ink-soft)">{esc(r["summary_en"])}</p>' if r.get('summary_en') else ''
         out.append(f'<li style="flex-wrap:wrap"><span class="c">{esc(r["id"])}<br>Grade {esc(top_grade(r["confidence"]))}</span>'
                    f'<div style="flex:1;min-width:14em"><b>{head}</b>{summ}'
                    f'<a href="../../records/{quote(r["id"])}.html" style="font-size:0.78rem">{esc(r["id"])} (full text in Japanese)</a></div></li>')
