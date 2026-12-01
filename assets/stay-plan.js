@@ -45,11 +45,14 @@
     var adultsSel = el.querySelector('.sp-adults');
     var out = el.querySelector('.sp-out');
     var seq = 0;
+    // 最初の日付は自動で入れる。客が日付を選ぶまでは、空いていなければ先の日付へ寄せる
+    var autoDate = true, movedFrom = null;
 
     var today = new Date(); today.setHours(0, 0, 0, 0);
     dateIn.min = ymd(addDays(today, 1), '-');
     dateIn.max = ymd(addDays(today, 365), '-');
-    if (!dateIn.value) dateIn.value = ymd(addDays(today, 30), '-');
+    var defaultDate = ymd(addDays(today, 30), '-');
+    if (!dateIn.value) dateIn.value = defaultDate;
 
     function prop() { return propSel ? propSel.value : el.getAttribute('data-sp-prop'); }
     function fillAdults() {
@@ -77,6 +80,29 @@
           out.removeAttribute('aria-busy');
           var shown = rs.filter(function (r) { return frames.indexOf(r.nights) >= 0; });
           if (shown.every(function (r) { return r.error; })) { fallback(p, start, adults); return; }
+          if (autoDate && !movedFrom && shown.every(function (r) { return !r.error && !r.avail; })) { seek(p, start, adults, my, rs); return; }
+          render(p, start, adults, rs);
+        });
+    }
+
+    // 1週間ずつ先へ（最大12回＝約3か月）、いちばん短い枠が空いている着く日を探す
+    function seek(p, start, adults, my, rs) {
+      out.setAttribute('aria-busy', 'true');
+      out.innerHTML = '<p class="sp-note">空いている日を探しています…</p>';
+      var max = new Date(dateIn.max.replace(/-/g, '/'));
+      (function step(k) {
+        var d = addDays(start, 7 * k);
+        if (k > 12 || d > max) { if (my === seq) { out.removeAttribute('aria-busy'); render(p, start, adults, rs); } return; }
+        query(p, d, frames[0], adults).then(function (r) {
+          if (my !== seq) return;
+          if (r.avail) { movedFrom = start; dateIn.value = ymd(d, '-'); run(); } else { step(k + 1); }
+        }).catch(function () { if (my === seq) { out.removeAttribute('aria-busy'); render(p, start, adults, rs); } });
+      })(1);
+    }
+
+    function render(p, start, adults, rs) {
+          var wantHint = frames.indexOf(28) >= 0 && frames.indexOf(21) < 0;
+          var shown = rs.filter(function (r) { return frames.indexOf(r.nights) >= 0; });
           var rows = shown.map(function (r) {
             var name = LABEL[r.nights] || r.nights + '泊';
             var sub = (name === r.nights + '泊' ? '' : r.nights + '泊・') + ymd(addDays(start, r.nights), '/').slice(5) + ' 発';
@@ -97,16 +123,17 @@
               hint = '<p class="sp-hint">3週間をお考えなら、4週間のほうが合計がお安くなります（この日程で3週間は ' + yen(r21.price + CLEANING) + '、4週間は ' + yen(r28.price + CLEANING) + '）。</p>';
             }
           }
-          out.innerHTML = '<table class="sp-table"><thead><tr><th>滞在</th><th>宿泊料</th><th>合計</th><th>1泊あたり</th><th><span class="sp-sr">予約</span></th></tr></thead><tbody>' + rows + '</tbody></table>' + hint +
+          var moved = movedFrom ? '<p class="sp-note sp-moved">' + ymd(movedFrom, '/') + ' 着は空いていないため、空いている着く日（' + ymd(start, '/') + '）で表示しています。</p>' : '';
+          out.innerHTML = moved + '<table class="sp-table"><thead><tr><th>滞在</th><th>宿泊料</th><th>合計</th><th>1泊あたり</th><th><span class="sp-sr">予約</span></th></tr></thead><tbody>' + rows + '</tbody></table>' + hint +
             '<p class="sp-note">' + ymd(start, '/') + ' 着・' + adults + '名。宿泊料は宿泊税と3人目からの料金を含みます。合計は、宿泊料に清掃料（1滞在 ' + yen(CLEANING) + '）を足した額です。</p>';
-        });
     }
 
     var t = null;
     function later() { clearTimeout(t); t = setTimeout(run, 250); }
-    if (propSel) propSel.addEventListener('change', function () { fillAdults(); later(); });
-    dateIn.addEventListener('change', later);
-    adultsSel.addEventListener('change', later);
+    function userChanged() { movedFrom = null; later(); }
+    if (propSel) propSel.addEventListener('change', function () { fillAdults(); if (autoDate) dateIn.value = defaultDate; userChanged(); });
+    dateIn.addEventListener('change', function () { autoDate = false; userChanged(); });
+    adultsSel.addEventListener('change', userChanged);
     fillAdults();
     run();
   }
