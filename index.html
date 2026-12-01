@@ -164,6 +164,33 @@
       .lp-area-link { letter-spacing: 0.06em; }
       .lp-gallery-grid { grid-template-columns: repeat(2, 1fr) !important; }
     }
+    /* 空きと料金の小さな欄（試作・Fujimi のみ） */
+    .sp-mini { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 14px; }
+    .sp-mini summary { cursor: pointer; font-size: 0.86rem; letter-spacing: 0.12em; color: var(--navy); list-style: none; }
+    .sp-mini summary::-webkit-details-marker { display: none; }
+    .sp-mini summary::after { content: ' ＋'; }
+    .sp-mini[open] summary::after { content: ' −'; }
+    .sp-mini .sp-form { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; margin-top: 16px; }
+    .sp-mini label { display: flex; flex-direction: column; gap: 6px; font-size: 0.7rem; letter-spacing: 0.14em; color: var(--ink-soft); }
+    .sp-mini select, .sp-mini input { font: inherit; font-size: 1rem; color: var(--navy); background: var(--white); border: 1px solid var(--line); border-radius: 0; padding: 10px; min-height: 44px; width: 100%; box-sizing: border-box; }
+    .sp-mini .sp-out { margin-top: 14px; }
+    .sp-mini .sp-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    .sp-mini .sp-table thead { display: none; }
+    .sp-mini .sp-table tr { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .sp-mini .sp-table th, .sp-mini .sp-table td { padding: 0; text-align: left; color: var(--navy); }
+    .sp-mini .sp-table tbody th { font-family: var(--serif); font-weight: 500; letter-spacing: 0.06em; }
+    .sp-mini .sp-table small { display: block; font-size: 0.7rem; color: var(--ink-soft); font-family: var(--sans); font-weight: 400; }
+    .sp-mini .sp-table td[data-k="宿泊料"] { display: none; }
+    .sp-mini .sp-table td[data-k="合計"] { text-align: right; }
+    .sp-mini .sp-table td[data-k="1泊あたり"] { grid-column: 2; text-align: right; font-size: 0.74rem; color: var(--ink-soft); }
+    .sp-mini .sp-table td[data-k="1泊あたり"]::after { content: '／泊'; }
+    .sp-mini .sp-table td:last-child { grid-column: 1 / -1; margin-top: 6px; }
+    .sp-mini .sp-table td:last-child .ds-btn { display: block; text-align: center; }
+    .sp-mini .sp-table tr.is-na td[colspan] { color: var(--ink-soft); text-align: right; }
+    .sp-mini .sp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .sp-mini .sp-note { margin: 10px 0 0; font-size: 0.72rem; line-height: 1.8; color: var(--ink-soft); }
+    .sp-mini .sp-hint { margin: 12px 0 0; padding: 10px 12px; background: var(--moon-tint); color: var(--navy); font-size: 0.78rem; line-height: 1.8; }
+    .sp-mini .sp-more { display: inline-block; margin-top: 12px; font-size: 0.8rem; color: var(--navy); border-bottom: 1px solid var(--line); }
   </style>
 </head>
 <body>
@@ -271,6 +298,15 @@
             <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370159&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="fujimi" data-pos="spaces">公式サイトで予約する</a>
             <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="spaces">Airbnb で予約する</a>
             <p class="lp-cta-note" data-claim="direct-rate">公式サイトからのご予約は、Airbnb より約5%お得です</p>
+            <details class="sp sp-mini" data-sp-prop="370159" data-sp-frames="2,7,28" data-sp-referer="lp-ja-spaces-plan">
+              <summary>空きと料金を見る</summary>
+              <div class="sp-form">
+                <label>着く日<input class="sp-date" type="date"></label>
+                <label>人数<select class="sp-adults"><option value="2" selected>2名</option></select></label>
+              </div>
+              <div class="sp-out" aria-live="polite"></div>
+              <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
+            </details>
           </div>
         </div>
       </div>
@@ -609,5 +645,6 @@
   if (wide.addEventListener) wide.addEventListener('change', function (m) { if (m.matches) setOpen(false); });
 })();
 </script>
+<script src="assets/stay-plan.js"></script>
 </body>
 </html>
