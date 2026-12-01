@@ -25,8 +25,10 @@
         var room = null;
         Object.keys(j).forEach(function (k) { if (j[k] && typeof j[k] === 'object' && 'roomsavail' in j[k]) room = j[k]; });
         if (!room) throw new Error('no room');
-        var avail = Number(room.roomsavail) > 0 && typeof room.price === 'number';
-        return { nights: nights, avail: avail, price: avail ? room.price : null };
+        // roomsavail と price は、数字で返るときと文字列で返るときがある
+        var price = Number(room.price);
+        var avail = Number(room.roomsavail) > 0 && isFinite(price) && price > 0;
+        return { nights: nights, avail: avail, price: avail ? price : null };
       });
   }
 
