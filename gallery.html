@@ -634,6 +634,14 @@
     });
   });
 
+  /* ---- #Fujimi・#Quriu・#Studio で開いたときは、その家に絞る ---- */
+  function filterFromHash() {
+    var h = decodeURIComponent((location.hash || '').slice(1));
+    tabs.forEach(function (tab) { if (tab.getAttribute('data-filter') === h) tab.click(); });
+  }
+  window.addEventListener('hashchange', filterFromHash);
+  filterFromHash();
+
   /* ---- Lightbox ---- */
   var lightbox = document.getElementById('gl-lightbox');
   var lightboxImg = document.getElementById('gl-lightbox-img');

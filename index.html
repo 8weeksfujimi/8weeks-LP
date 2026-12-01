@@ -164,6 +164,16 @@
       .lp-area-link { letter-spacing: 0.06em; }
       .lp-gallery-grid { grid-template-columns: repeat(2, 1fr) !important; }
     }
+    /* 家の欄: 予約の前に写真を見せる */
+    .lp-photos { margin: 0 0 26px; }
+    .lp-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .lp-thumb { display: block; aspect-ratio: 1 / 1; overflow: hidden; background: var(--washi); }
+    .lp-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.8s ease; }
+    .lp-thumb:hover img { transform: scale(1.06); }
+    .lp-thumbs-more { display: inline-block; margin-top: 12px; font-size: 0.82rem; letter-spacing: 0.08em; color: var(--navy); border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+    @media (max-width: 860px) {
+      .lp-space > div:last-child > .lp-photos { order: 4; margin-top: 18px; }
+    }
     /* 空きと料金の小さな欄（3棟） */
     .sp-mini { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 14px; }
     .sp-mini summary { cursor: pointer; font-size: 0.86rem; letter-spacing: 0.12em; color: var(--navy); list-style: none; }
@@ -274,6 +284,33 @@
   </div>
 </section>
 
+<!-- ============ Gallery ============ -->
+<section id="gallery" style="background:var(--washi); padding:110px 24px;" data-screen-label="Gallery">
+  <div style="max-width:1080px; margin:0 auto;">
+    <div style="text-align:center;">
+      <h2 class="sh-title" style="color:var(--navy);">Property Gallery</h2>
+      <p class="sh-sub" style="color:var(--ink-soft);">八ヶ岳山麓の静寂な空間で過ごす特別な時間</p>
+    </div>
+    <div class="lp-gallery-grid" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:48px;">
+      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
+        <img src="assets/photos/fujimi_living.jpg" alt="" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
+        <img src="assets/photos/quriu_view.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
+        <img src="assets/photos/studio_bedroom.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
+        <img src="assets/photos/quriu_exterior.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+    </div>
+    <div style="display:flex; justify-content:center; margin-top:34px;">
+      <a href="gallery.html"><button type="button" class="ds-btn ds-btn-outline">さらに写真を見る</button></a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ Three Spaces ============ -->
 <section id="spaces" style="background:var(--white); padding:110px 24px;" data-screen-label="Three Spaces">
   <div style="max-width:1080px; margin:0 auto;">
@@ -294,6 +331,15 @@
             2寝室・定員6名
           </p>
           <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:26px;">グランドピアノのある森の中の一棟貸切別荘</p>
+          <div class="lp-photos">
+            <div class="lp-thumbs">
+              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2243.jpg" alt="森の中に建つ 8weeks Fujimi の外観" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2457.jpg" alt="テーブルにワインとノート" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2464.jpg" alt="木のトレーに並ぶ器とポット" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2496.jpg" alt="かごに入った絵本" loading="lazy"></a>
+            </div>
+            <a class="lp-thumbs-more" href="gallery.html#Fujimi">写真をすべて見る（41枚）→</a>
+          </div>
           <div class="lp-cta">
             <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370159&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="fujimi" data-pos="spaces">公式サイトで予約する</a>
             <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="spaces">Airbnb で予約する</a>
@@ -322,6 +368,15 @@
             2寝室・定員6名
           </p>
           <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:26px;">複数世帯で楽しめる100m²超のフロア貸切、マウンテンビュー</p>
+          <div class="lp-photos">
+            <div class="lp-thumbs">
+              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu1.jpeg" alt="薪ストーブのあるダイニング" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu11.jpeg" alt="窓の外に雪の景色が広がるサンルーム" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu8.jpeg" alt="冬の朝、八ヶ岳と町を見下ろす眺め" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu7.jpeg" alt="楽譜をのせたピアノ" loading="lazy"></a>
+            </div>
+            <a class="lp-thumbs-more" href="gallery.html#Quriu">写真をすべて見る（33枚）→</a>
+          </div>
           <div class="lp-cta">
             <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370160&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="quriu" data-pos="spaces">公式サイトで予約する</a>
             <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="spaces">Airbnb で予約する</a>
@@ -350,6 +405,15 @@
             2寝室・定員4名
           </p>
           <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:26px;">富士見商店街のリノベーションフラット、車がなくても</p>
+          <div class="lp-photos">
+            <div class="lp-thumbs">
+              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9166.jpeg" alt="古い箪笥のある廊下" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9228.jpeg" alt="白いタイルのキッチン" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9193.jpeg" alt="うさぎの版画と小物" loading="lazy"></a>
+              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9188.jpeg" alt="ブリキのバケツに咲く花" loading="lazy"></a>
+            </div>
+            <a class="lp-thumbs-more" href="gallery.html#Studio">写真をすべて見る（35枚）→</a>
+          </div>
           <div class="lp-cta">
             <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370161&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="studio" data-pos="spaces">公式サイトで予約する</a>
             <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="spaces">Airbnb で予約する</a>
@@ -371,32 +435,6 @@
   </div>
 </section>
 
-<!-- ============ Gallery ============ -->
-<section id="gallery" style="background:var(--white); padding:110px 24px;" data-screen-label="Gallery">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Property Gallery</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">八ヶ岳山麓の静寂な空間で過ごす特別な時間</p>
-    </div>
-    <div class="lp-gallery-grid" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:48px;">
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/fujimi_living.jpg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/quriu_view.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/studio_bedroom.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/quriu_exterior.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-    </div>
-    <div style="display:flex; justify-content:center; margin-top:34px;">
-      <a href="gallery.html"><button type="button" class="ds-btn ds-btn-outline">さらに写真を見る</button></a>
-    </div>
-  </div>
-</section>
 
 <!-- ============ Guest Voices ============ -->
 <section id="voices" style="background:var(--washi); padding:110px 24px;" data-screen-label="Guest Voices">
