@@ -111,9 +111,9 @@
             if (!r.avail) return '<tr class="is-na">' + head + '<td colspan="3">空きなし</td><td></td></tr>';
             var total = r.price + CLEANING;
             return '<tr>' + head +
-              '<td data-k="宿泊料">' + yen(r.price) + '</td>' +
-              '<td data-k="合計"><b>' + yen(total) + '</b><small>清掃料 ' + yen(CLEANING) + ' を含む</small></td>' +
-              '<td data-k="1泊あたり">' + yen(total / r.nights) + '</td>' +
+              '<td data-k="RATE">' + yen(r.price) + '</td>' +
+              '<td data-k="TOTAL"><b>' + yen(total) + '</b><small>清掃料 ' + yen(CLEANING) + ' を含む</small></td>' +
+              '<td data-k="PER NIGHT">' + yen(total / r.nights) + '</td>' +
               '<td><a class="ds-btn ds-btn-primary ds-btn-sm" href="' + bookUrl(p, start, r.nights, adults, referer) + '" data-book="direct" data-pos="plan" data-nights="' + r.nights + '">この日程でリクエストする</a></td></tr>';
           }).join('');
           var hint = '';
@@ -124,7 +124,7 @@
             }
           }
           var moved = movedFrom ? '<p class="sp-note sp-moved">' + ymd(movedFrom, '/') + ' 着は空いていないため、空いている着く日（' + ymd(start, '/') + '）で表示しています。</p>' : '';
-          out.innerHTML = moved + '<table class="sp-table"><thead><tr><th>滞在</th><th>宿泊料</th><th>合計</th><th>1泊あたり</th><th><span class="sp-sr">予約</span></th></tr></thead><tbody>' + rows + '</tbody></table>' + hint +
+          out.innerHTML = moved + '<table class="sp-table"><thead><tr><th lang="en">STAY</th><th lang="en">RATE</th><th lang="en">TOTAL</th><th lang="en">PER NIGHT</th><th><span class="sp-sr">予約</span></th></tr></thead><tbody>' + rows + '</tbody></table>' + hint +
             '<p class="sp-note">' + ymd(start, '/') + ' 着・' + adults + '名。宿泊料は宿泊税と3人目からの料金を含みます。合計は、宿泊料に清掃料（1滞在 ' + yen(CLEANING) + '）を足した額です。</p>';
     }
 

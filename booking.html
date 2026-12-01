@@ -216,7 +216,7 @@
       .sp-table th, .sp-table td { border: 0; padding: 0; }
       .sp-table tbody th { grid-column: 1 / -1; }
       .sp-table td[data-k]::before { content: attr(data-k); display: block; font-size: 0.68rem; letter-spacing: 0.14em; color: var(--ink-soft); }
-      .sp-table td[data-k="宿泊料"] { display: none; }
+      .sp-table td[data-k="RATE"] { display: none; }
       .sp-table td:last-child { grid-column: 1 / -1; text-align: left; margin-top: 8px; }
       .sp-table td:last-child .ds-btn { width: 100%; text-align: center; box-sizing: border-box; }
       .sp-table tr.is-na td[colspan] { grid-column: 1 / -1; }
@@ -287,15 +287,15 @@
     </div>
     <div class="sp" data-sp-frames="7,14,28,56" data-sp-referer="lp-ja-plan">
       <div class="sp-form">
-        <label>家
+        <label><span lang="en">HOUSE</span>
           <select class="sp-prop">
             <option value="370159">8weeks Fujimi</option>
             <option value="370160">8weeks Quriu</option>
             <option value="370161">8weeks Studio</option>
           </select>
         </label>
-        <label>着く日<input class="sp-date" type="date"></label>
-        <label>人数<select class="sp-adults"><option value="2" selected>2名</option></select></label>
+        <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
+        <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
       </div>
       <div class="sp-out" aria-live="polite">
         <noscript><p class="sp-note">空きと料金は、各家の予約ページでご確認ください。</p></noscript>
@@ -408,6 +408,6 @@
   if (wide.addEventListener) wide.addEventListener('change', function (m) { if (m.matches) setOpen(false); });
 })();
 </script>
-<script src="assets/stay-plan.js?v=2026120102"></script>
+<script src="assets/stay-plan.js?v=2026120103"></script>
 </body>
 </html>

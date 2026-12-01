@@ -180,10 +180,10 @@
     .sp-mini .sp-table th, .sp-mini .sp-table td { padding: 0; text-align: left; color: var(--navy); }
     .sp-mini .sp-table tbody th { font-family: var(--serif); font-weight: 500; letter-spacing: 0.06em; }
     .sp-mini .sp-table small { display: block; font-size: 0.7rem; color: var(--ink-soft); font-family: var(--sans); font-weight: 400; }
-    .sp-mini .sp-table td[data-k="宿泊料"] { display: none; }
-    .sp-mini .sp-table td[data-k="合計"] { text-align: right; }
-    .sp-mini .sp-table td[data-k="1泊あたり"] { grid-column: 2; text-align: right; font-size: 0.74rem; color: var(--ink-soft); }
-    .sp-mini .sp-table td[data-k="1泊あたり"]::after { content: '／泊'; }
+    .sp-mini .sp-table td[data-k="RATE"] { display: none; }
+    .sp-mini .sp-table td[data-k="TOTAL"] { text-align: right; }
+    .sp-mini .sp-table td[data-k="PER NIGHT"] { grid-column: 2; text-align: right; font-size: 0.74rem; color: var(--ink-soft); }
+    .sp-mini .sp-table td[data-k="PER NIGHT"]::after { content: '／泊'; }
     .sp-mini .sp-table td:last-child { grid-column: 1 / -1; margin-top: 6px; }
     .sp-mini .sp-table td:last-child .ds-btn { display: block; text-align: center; }
     .sp-mini .sp-table tr.is-na td[colspan] { color: var(--ink-soft); text-align: right; }
@@ -301,8 +301,8 @@
             <details class="sp sp-mini" data-sp-prop="370159" data-sp-frames="2,7,28" data-sp-referer="lp-ja-spaces-plan">
               <summary>空きと料金を見る</summary>
               <div class="sp-form">
-                <label>着く日<input class="sp-date" type="date"></label>
-                <label>人数<select class="sp-adults"><option value="2" selected>2名</option></select></label>
+                <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
+                <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
               </div>
               <div class="sp-out" aria-live="polite"></div>
               <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
@@ -329,8 +329,8 @@
             <details class="sp sp-mini" data-sp-prop="370160" data-sp-frames="2,7,28" data-sp-referer="lp-ja-spaces-plan">
               <summary>空きと料金を見る</summary>
               <div class="sp-form">
-                <label>着く日<input class="sp-date" type="date"></label>
-                <label>人数<select class="sp-adults"><option value="2" selected>2名</option></select></label>
+                <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
+                <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
               </div>
               <div class="sp-out" aria-live="polite"></div>
               <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
@@ -357,8 +357,8 @@
             <details class="sp sp-mini" data-sp-prop="370161" data-sp-frames="1,7,28" data-sp-referer="lp-ja-spaces-plan">
               <summary>空きと料金を見る</summary>
               <div class="sp-form">
-                <label>着く日<input class="sp-date" type="date"></label>
-                <label>人数<select class="sp-adults"><option value="2" selected>2名</option></select></label>
+                <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
+                <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
               </div>
               <div class="sp-out" aria-live="polite"></div>
               <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
@@ -663,6 +663,6 @@
   if (wide.addEventListener) wide.addEventListener('change', function (m) { if (m.matches) setOpen(false); });
 })();
 </script>
-<script src="assets/stay-plan.js?v=2026120102"></script>
+<script src="assets/stay-plan.js?v=2026120103"></script>
 </body>
 </html>
