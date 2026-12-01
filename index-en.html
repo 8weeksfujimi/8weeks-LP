@@ -83,7 +83,7 @@
     .lp-area-link:hover { color: var(--navy-2); border-color: var(--moon); }
     @media (max-width: 860px) {
       .lp-space, .lp-host-grid, .lp-booking-cols, .lp-area-teaser { grid-template-columns: 1fr !important; }
-      /* 1列のときは、どの棟も「番号と名前 → 写真 → 評価と説明 → ボタン」の順にそろえる */
+      /* 1列のときは、どの棟も「番号と名前 → 写真 → 説明 → ボタン」の順にそろえる */
       .lp-space { gap: 0 !important; }
       .lp-space > div:first-child { order: 3 !important; }
       .lp-space > div:last-child { display: contents; }
@@ -343,8 +343,6 @@
 <!-- ============ Trust bar ============ -->
 <div style="background:var(--navy); border-top:1px solid rgba(255,255,255,0.12); color:rgba(255,255,255,0.9); padding:16px 24px;">
   <div style="max-width:1080px; margin:0 auto; display:flex; justify-content:center; gap:12px clamp(24px, 6vw, 72px); font-size:0.82rem; letter-spacing:0.1em; flex-wrap:wrap;">
-    <div><span style="color:var(--moon);">★</span> 4.98 Airbnb Average Rating</div>
-    <div>190+ Reviews</div>
     <div><a href="#booking" class="lp-trust-link" data-claim="direct-rate">Book direct: about 5% less than Airbnb</a></div>
   </div>
 </div>
@@ -439,7 +437,7 @@
           <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">01</span>
           <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;">8weeks Fujimi</h3>
           <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            <span style="color:#C9A227;">★</span> <b style="font-family:var(--serif); font-size:1.05rem;">4.99</b> · 94 reviews · 2 bedrooms · up to 6 guests
+            2 bedrooms · up to 6 guests
           </p>
           <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:10px;">A private forest villa with a grand piano</p>
           <p class="lp-space-meta">Entire house · Free parking · About 3 min by car to Fujimi Panorama Resort</p>
@@ -459,7 +457,7 @@
           <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">02</span>
           <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;">8weeks Quriu</h3>
           <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            <span style="color:#C9A227;">★</span> <b style="font-family:var(--serif); font-size:1.05rem;">4.97</b> · 66 reviews · 2 bedrooms · up to 6 guests
+            2 bedrooms · up to 6 guests
           </p>
           <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:10px;">A full floor over 100m², with mountain views, perfect for multiple families</p>
           <p class="lp-space-meta">Private floor · Wood stove · Free parking · About 5 min by car to Fujimi Panorama Resort</p>
@@ -479,7 +477,7 @@
           <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">03</span>
           <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;">8weeks Studio</h3>
           <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            <span style="color:#C9A227;">★</span> <b style="font-family:var(--serif); font-size:1.05rem;">4.97</b> · 34 reviews · 2 bedrooms · up to 4 guests
+            2 bedrooms · up to 4 guests
           </p>
           <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:10px;">A renovated flat on Fujimi's shopping street — no car needed</p>
           <p class="lp-space-meta">3-min walk from JR Fujimi Station · Free parking</p>
@@ -537,7 +535,6 @@
         <div class="voice-card">
           <div class="voice-card-top">
             <span class="ds-badge ds-badge-lang">NORSK · NORWAY</span>
-            <span class="voice-card-stars">★★★★★</span>
           </div>
           <p class="voice-card-original">«Vi har aldri opplevd bedre verter enn Rei og Shunji. Vi spiste soba sammen, snakket om film og musikk.»</p>
           <p class="voice-card-tr"><span class="tag">EN</span>"We've never met better hosts than Rei and Shunji. We shared soba together, and talked about film and music."</p>
@@ -547,7 +544,6 @@
         <div class="voice-card">
           <div class="voice-card-top">
             <span class="ds-badge ds-badge-lang">ENGLISH · MALAYSIA</span>
-            <span class="voice-card-stars">★★★★★</span>
           </div>
           <p class="voice-card-original">"Wished we stayed longer! Our favourite part are the musical instruments — a baby grand piano, 3 acoustic guitars, a drum pad and a djembe drum!"</p>
           <cite class="voice-card-cite">— Airbnb Guest · 8weeks Fujimi</cite>
@@ -556,7 +552,6 @@
         <div class="voice-card">
           <div class="voice-card-top">
             <span class="ds-badge ds-badge-lang">FRANÇAIS</span>
-            <span class="voice-card-stars">★★★★★</span>
           </div>
           <p class="voice-card-original">« Un vrai paradis au milieu des Alpes japonaises&nbsp;! Un havre de paix avec des propriétaires absolument adorables&nbsp;! »</p>
           <p class="voice-card-tr"><span class="tag">EN</span>"A true paradise in the middle of the Japanese Alps."</p>
@@ -566,7 +561,6 @@
         <div class="voice-card">
           <div class="voice-card-top">
             <span class="ds-badge ds-badge-lang">中文</span>
-            <span class="voice-card-stars">★★★★★</span>
           </div>
           <p class="voice-card-original">「我们在这里度过了非常开心的四天，并一定会再次回到这里。房主用心布置的一切都很喜欢。」</p>
           <p class="voice-card-tr"><span class="tag">EN</span>"We spent four wonderful days here and will definitely be back. We loved every detail the hosts thoughtfully prepared."</p>
@@ -576,7 +570,6 @@
         <div class="voice-card">
           <div class="voice-card-top">
             <span class="ds-badge ds-badge-lang">한국어</span>
-            <span class="voice-card-stars">★★★★★</span>
           </div>
           <p class="voice-card-original">「가족들끼리 조용하게 BBQ하고 쉴 수 있어서 너무 좋았습니다.」</p>
           <p class="voice-card-tr"><span class="tag">EN</span>"It was wonderful to have a quiet family barbecue and simply relax together."</p>
@@ -586,7 +579,6 @@
         <div class="voice-card">
           <div class="voice-card-top">
             <span class="ds-badge ds-badge-lang">DEUTSCH</span>
-            <span class="voice-card-stars">★★★★★</span>
           </div>
           <p class="voice-card-original">„Beste Airbnb-Erfahrung in Japan. Wir haben uns sofort wie zuhause gefühlt."</p>
           <p class="voice-card-tr"><span class="tag">EN</span>"Our best Airbnb experience in Japan. We felt right at home from the moment we arrived."</p>
