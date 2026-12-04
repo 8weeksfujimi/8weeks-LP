@@ -29,31 +29,261 @@
     "@graph": [
       {
         "@type": "LodgingBusiness",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business",
         "name": "8weeks Stay",
-        "description": "Three private vacation rentals in Fujimi, Nagano, Japan, at about 1,000 m elevation at the foot of the Yatsugatake mountains, about two hours from Tokyo.",
+        "description": "A hidden gem at the foot of the Yatsugatake mountains: three private homes in Fujimi, Nagano, Japan, about 1,000 m above sea level, for stays of one to eight weeks.",
         "url": "https://8weeksfujimi.github.io/8weeks-LP/index-en.html",
         "image": "https://8weeksfujimi.github.io/8weeks-LP/assets/images/logos/fujimi.jpg",
         "email": "8weeks.fujimi@gmail.com",
-        "address": { "@type": "PostalAddress", "streetAddress": "9736-1 Fujimi", "addressLocality": "Fujimi-machi, Suwa-gun", "addressRegion": "Nagano", "postalCode": "399-0211", "addressCountry": "JP" },
-        "parentOrganization": { "@type": "Organization", "name": "8weeks合同会社" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "9736-1 Fujimi",
+          "addressLocality": "Fujimi-machi, Suwa-gun",
+          "addressRegion": "Nagano",
+          "postalCode": "399-0211",
+          "addressCountry": "JP"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "8weeks合同会社"
+        },
         "containsPlace": [
-          { "@type": "Accommodation", "name": "8weeks Fujimi", "description": "A private house in the forest with a grand piano.", "numberOfBedrooms": 2 },
-          { "@type": "Accommodation", "name": "8weeks Quriu", "description": "A private floor of more than 100 m² with mountain views and a wood stove.", "numberOfBedrooms": 2 },
-          { "@type": "Accommodation", "name": "8weeks Studio", "description": "A renovated flat on Fujimi's shopping street, a 3-minute walk from JR Fujimi Station.", "numberOfBedrooms": 2 }
+          {
+            "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/fujimi.html#home"
+          },
+          {
+            "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/quriu.html#home"
+          },
+          {
+            "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/studio.html#home"
+          }
+        ],
+        "checkinTime": "15:00",
+        "checkoutTime": "11:00",
+        "petsAllowed": false,
+        "smokingAllowed": false,
+        "availableLanguage": [
+          "ja",
+          "en"
+        ]
+      },
+      {
+        "@type": "House",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/fujimi.html#home",
+        "name": "8weeks Fujimi",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/stays/fujimi.html",
+        "description": "A private house in the forest with a grand piano: the home our family lived in, now open to guests. Long stays welcome.",
+        "containedInPlace": {
+          "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business"
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 64,
+          "unitCode": "MTK"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 5
+        },
+        "petsAllowed": false,
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wi-Fi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Desk for work",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Kitchen",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Free parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Grand piano",
+            "value": true
+          }
+        ]
+      },
+      {
+        "@type": "Accommodation",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/quriu.html#home",
+        "name": "8weeks Quriu",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/stays/quriu.html",
+        "description": "A private 120 m² floor with views of the Yatsugatake mountains and a wood stove. The owners live upstairs, with a completely separate entrance.",
+        "containedInPlace": {
+          "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business"
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 120,
+          "unitCode": "MTK"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 2,
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 6
+        },
+        "petsAllowed": false,
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wi-Fi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Desk for work",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Kitchen",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Free parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wood stove",
+            "value": true
+          }
+        ]
+      },
+      {
+        "@type": "Apartment",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/studio.html#home",
+        "name": "8weeks Studio",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/stays/studio.html",
+        "description": "A renovated flat on Fujimi's shopping street, a 3-minute walk from JR Fujimi Station. No car needed.",
+        "containedInPlace": {
+          "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business"
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 63,
+          "unitCode": "MTK"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 4
+        },
+        "petsAllowed": false,
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wi-Fi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Desk for work",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Kitchen",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Free parking",
+            "value": true
+          }
         ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "Where is 8weeks Stay?", "acceptedAnswer": { "@type": "Answer", "text": "In Fujimi-machi (Fujimi town), Nagano Prefecture, Japan: a highland town at about 1,000 m elevation at the foot of the Yatsugatake mountains, about two hours from Tokyo. This is Fujimi in Nagano, not the city of Fujimi in Saitama." } },
-          { "@type": "Question", "name": "How do I get there from Tokyo?", "acceptedAnswer": { "@type": "Answer", "text": "It takes about two hours, by car or by JR Chuo Line limited express to Fujimi Station. 8weeks Studio is a 3-minute walk from the station. For 8weeks Fujimi and 8weeks Quriu, a car is the easiest way to get around. All three stays have free parking." } },
-          { "@type": "Question", "name": "What are the three stays like?", "acceptedAnswer": { "@type": "Answer", "text": "8weeks Fujimi is a private house in the forest with a grand piano. 8weeks Quriu is a private floor of more than 100 m² with mountain views and a wood stove, with room for two families. 8weeks Studio is a renovated flat on Fujimi's shopping street, a 3-minute walk from the station. Each has two bedrooms and a kitchen." } },
-          { "@type": "Question", "name": "How do I book, and is it cheaper to book direct?", "acceptedAnswer": { "@type": "Answer", "text": "Choose a stay and press “Book direct” to open our booking page, where you can see the calendar and the price for your dates and send a booking request. Booking direct costs about 5% less than booking the same stay on Airbnb. Stays of 7 nights or more, and of 28 nights or more, are discounted automatically. You can also book on Airbnb if you prefer." } },
-          { "@type": "Question", "name": "What happens after I send a booking request?", "acceptedAnswer": { "@type": "Answer", "text": "We check availability and reply by email within 48 hours. Nothing is charged when you send the request. Payment is by credit card." } },
-          { "@type": "Question", "name": "What is the cancellation policy?", "acceptedAnswer": { "@type": "Answer", "text": "Cancellation is free until 5 days before check-in. For stays of 28 nights or more, it is free until 30 days before check-in. The full policy is shown on the booking page." } },
-          { "@type": "Question", "name": "How does check-in work?", "acceptedAnswer": { "@type": "Answer", "text": "All three stays are self check-in: a key box at 8weeks Fujimi and 8weeks Quriu, from 3 pm, and a smart lock with a door code at 8weeks Studio." } },
-          { "@type": "Question", "name": "Is there parking, and can you store luggage?", "acceptedAnswer": { "@type": "Answer", "text": "All three stays have free parking. All three can also keep your luggage before check-in or after check-out. Please ask your host after booking." } },
-          { "@type": "Question", "name": "Can I ski or go mountain biking nearby?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Fujimi Panorama Resort is about 3 minutes by car from 8weeks Fujimi and about 5 minutes from 8weeks Quriu. From Fujimi Station, a 3-minute walk from 8weeks Studio, a free shuttle bus runs to the resort during its operating season; please check the resort's official site for dates and times. Winter is for skiing and snowboarding, and from spring to autumn there are the gondola, the mountain-bike park and trekking." } }
+          {
+            "@type": "Question",
+            "name": "Where is 8weeks Stay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Fujimi-machi (Fujimi town), Nagano Prefecture, Japan: a highland town at about 1,000 m elevation at the foot of the Yatsugatake mountains, about two hours from Tokyo. This is Fujimi in Nagano, not the city of Fujimi in Saitama."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get there from Tokyo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It takes about two hours, by car or by JR Chuo Line limited express to Fujimi Station. 8weeks Studio is a 3-minute walk from the station. For 8weeks Fujimi and 8weeks Quriu, a car is the easiest way to get around. All three stays have free parking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the three stays like?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "8weeks Fujimi is a private house in the forest with a grand piano. 8weeks Quriu is a private floor of more than 100 m² with mountain views and a wood stove, with room for two families. 8weeks Studio is a renovated flat on Fujimi's shopping street, a 3-minute walk from the station. Each has two bedrooms and a kitchen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I book, and is it cheaper to book direct?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a stay and press “Book direct” to open our booking page, where you can see the calendar and the price for your dates and send a booking request. Booking direct costs about 5% less than booking the same stay on Airbnb. Stays of 7 nights or more, and of 28 nights or more, are discounted automatically. You can also book on Airbnb if you prefer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after I send a booking request?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We check availability and reply by email within 48 hours. Nothing is charged when you send the request. Payment is by credit card."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the cancellation policy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancellation is free until 5 days before check-in. For stays of 28 nights or more, it is free until 30 days before check-in. The full policy is shown on the booking page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does check-in work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All three stays are self check-in: a key box at 8weeks Fujimi and 8weeks Quriu, from 3 pm, and a smart lock with a door code at 8weeks Studio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there parking, and can you store luggage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All three stays have free parking. All three can also keep your luggage before check-in or after check-out. Please ask your host after booking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I ski or go mountain biking nearby?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Fujimi Panorama Resort is about 3 minutes by car from 8weeks Fujimi and about 5 minutes from 8weeks Quriu. From Fujimi Station, a 3-minute walk from 8weeks Studio, a free shuttle bus runs to the resort during its operating season; please check the resort's official site for dates and times. Winter is for skiing and snowboarding, and from spring to autumn there are the gondola, the mountain-bike park and trekking."
+            }
+          }
         ]
       }
     ]
@@ -94,6 +324,11 @@
       .lp-space > div:last-child > a { order: 5; justify-self: start; }
     }
     @media (prefers-reduced-motion: reduce) { .lp-scroll-hint::after { animation: none; } }
+
+    /* ---- Long stay ---- */
+    .ls-nb { display: inline-block; }
+    .ls-body p { margin: 0 0 1.6em; font-size: 0.98rem; line-height: 2.1; color: var(--ink); }
+    .ls-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 34px; margin-top: 18px; }
 
     /* ---- Design-system primitives baked in as static CSS ---- */
     .ds-btn { display: inline-block; font-family: var(--sans); font-size: 0.82rem; letter-spacing: var(--tracking-btn); padding: var(--btn-pad); border: 1px solid transparent; border-radius: 0; cursor: pointer; background: transparent; transition: background var(--dur-hover), color var(--dur-hover), border-color var(--dur-hover), opacity var(--dur-hover); text-decoration: none; line-height: 1.6; }
@@ -420,6 +655,25 @@
   </div>
 </section>
 
+<!-- ============ Long stay ============ -->
+<section id="longstay" style="background:var(--washi); padding:110px 24px;" data-screen-label="Long Stay">
+  <div style="max-width:720px; margin:0 auto;">
+    <div style="text-align:center; margin-bottom:48px;">
+      <h2 class="sh-title" style="color:var(--navy);">Stay a While in a Hidden Gem</h2>
+      <p class="sh-sub" style="color:var(--ink-soft);">A hidden gem at the foot of the Yatsugatake mountains: three private homes in Fujimi, Nagano, for stays of one to eight weeks.</p>
+    </div>
+    <div class="ls-body">
+      <p>Fujimi is a small town at the foot of the Yatsugatake mountains, about 1,000&nbsp;m above sea level: a hidden gem, one step away from Japan's busy tourist spots. With fewer people around, ordinary days simply carry on — a morning walk, work or reading in the afternoon, a little shopping in the early evening.</p>
+      <p>We named 8weeks after our own story. In 2020 our family came here from the city, lived here for eight weeks, and decided to stay. We invite you to try life in this town the same way, for anywhere from one to eight weeks.</p>
+      <p data-claim="longstay-satisfaction">Few people have heard of the town, yet our guests write that they “wished we stayed longer” and “felt right at home from the moment we arrived.” Each of the three homes is rented to one party only, with a kitchen, Wi-Fi and a desk for work. Nightly rates go down for stays of 7 nights or more and of 28 nights or more.</p>
+    </div>
+    <div class="ls-links">
+      <a class="lp-area-link" href="#spaces">See the three homes<span aria-hidden="true">↓</span></a>
+      <a class="lp-area-link" href="#faq">Questions about longer stays<span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ Three Spaces ============ -->
 <section id="spaces" style="background:var(--white); padding:110px 24px;" data-screen-label="Three Spaces">
   <div style="max-width:1080px; margin:0 auto;">
@@ -641,7 +895,7 @@
   <div style="max-width:880px; margin:0 auto;">
     <div style="text-align:center;">
       <h2 class="sh-title" style="color:var(--navy);">Frequently Asked Questions</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">Getting here, the three stays, and how booking works</p>
+      <p class="sh-sub" style="color:var(--ink-soft);">Getting here, the three stays, longer stays, and how booking works</p>
     </div>
     <dl class="lp-faq">
       <dt>Where is 8weeks Stay?</dt>
@@ -662,6 +916,24 @@
       <dd>All three stays have free parking. All three can also keep your luggage before check-in or after check-out. Please ask your host after booking.</dd>
       <dt>Can I ski or go mountain biking nearby?</dt>
       <dd>Yes. Fujimi Panorama Resort is about 3 minutes by car from 8weeks Fujimi and about 5 minutes from 8weeks Quriu. From Fujimi Station, a 3-minute walk from 8weeks Studio, a free shuttle bus runs to the resort during its operating season; please check the resort's official site for dates and times. Winter is for skiing and snowboarding, and from spring to autumn there are the gondola, the mountain-bike park and trekking.</dd>
+      <dt>How long can I stay?</dt>
+      <dd>You choose the number of nights. On the booking page, pick your dates to see the total for your stay.</dd>
+      <dt>Is a longer stay cheaper?</dt>
+      <dd>Yes. The nightly rate goes down for stays of 7 nights or more and of 28 nights or more. The cleaning fee is ¥5,450 per stay.</dd>
+      <dt>Is the home cleaned during my stay?</dt>
+      <dd>There is no front desk, no breakfast and no daily cleaning.</dd>
+      <dt>Can I work there?</dt>
+      <dd>All three homes have Wi-Fi and a desk for work. The connection at 8weeks Fujimi is 79&nbsp;Mbps (as shown on Airbnb).</dd>
+      <dt>Are there shops nearby?</dt>
+      <dd>8weeks Studio is on Fujimi's shopping street, close to a craft liquor shop, a coffee roaster, a bookshop and a record shop. From 8weeks Fujimi and 8weeks Quriu, a car is handy for shopping too.</dd>
+      <dt>How might I spend my days in a hidden-gem town?</dt>
+      <dd>Browsing the shopping street, a train trip to the sake breweries of Suwa, and skiing at Fujimi Panorama Resort (about 3 minutes by car from 8weeks Fujimi, about 5 from 8weeks Quriu). There is room for a fire outdoors at 8weeks Fujimi and 8weeks Quriu, and a grand piano in the living room at 8weeks Fujimi.</dd>
+      <dt>What is winter like?</dt>
+      <dd>The town sits at about 1,000&nbsp;m. 8weeks Quriu has a wood stove.</dd>
+      <dt>Is it good for children?</dt>
+      <dd>8weeks Fujimi is the house where we raised our daughter, with picture books, instruments and toys. 8weeks Quriu is also a comfortable place to stay with small children.</dd>
+      <dt>Can I ask about moving to the area?</dt>
+      <dd>Yes. Your host, Rei, is happy to answer questions about relocating to the area and what's best to see and do each season.</dd>
     </dl>
   </div>
 </section>
