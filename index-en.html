@@ -31,7 +31,7 @@
         "@type": "LodgingBusiness",
         "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business",
         "name": "8weeks Stay",
-        "description": "A hidden gem at the foot of the Yatsugatake mountains: three private homes in Fujimi, Nagano, Japan, about 1,000 m above sea level, for stays of one to eight weeks.",
+        "description": "Three private homes in Fujimi, Nagano, Japan, a highland town ringed by mountains about 1,000 m above sea level, for living an everyday life for one to eight weeks.",
         "url": "https://8weeksfujimi.github.io/8weeks-LP/index-en.html",
         "image": "https://8weeksfujimi.github.io/8weeks-LP/assets/images/logos/fujimi.jpg",
         "email": "8weeks.fujimi@gmail.com",
@@ -328,6 +328,13 @@
     /* ---- Long stay ---- */
     .ls-nb { display: inline-block; }
     .ls-body p { margin: 0 0 1.6em; font-size: 0.98rem; line-height: 2.1; color: var(--ink); }
+    .ls-days { margin: 8px 0 2.2em; padding: 30px 28px 10px; background: var(--white); border: 1px solid var(--line); }
+    .ls-days h3 { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; letter-spacing: 0.12em; color: var(--navy); margin: 0 0 18px; text-align: center; }
+    .ls-days dl { margin: 0; }
+    .ls-days dt { font-family: var(--serif); font-size: 0.9rem; letter-spacing: 0.14em; color: var(--navy-2); margin: 0; padding-top: 14px; border-top: 1px solid var(--line); }
+    .ls-days dt:first-child { border-top: 0; padding-top: 0; }
+    .ls-days dd { margin: 4px 0 14px; font-size: 0.93rem; line-height: 2; color: var(--ink); }
+    @media (min-width: 640px) { .ls-days dl { display: grid; grid-template-columns: 6.5em 1fr; } .ls-days dt { padding-top: 14px; } .ls-days dd { margin: 0; padding: 14px 0; border-top: 1px solid var(--line); } .ls-days dt:first-child, .ls-days dt:first-child + dd { border-top: 0; padding-top: 0; } }
     .ls-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 34px; margin-top: 18px; }
 
     /* ---- Design-system primitives baked in as static CSS ---- */
@@ -659,13 +666,24 @@
 <section id="longstay" style="background:var(--washi); padding:110px 24px;" data-screen-label="Long Stay">
   <div style="max-width:720px; margin:0 auto;">
     <div style="text-align:center; margin-bottom:48px;">
-      <h2 class="sh-title" style="color:var(--navy);">Stay a While in a Hidden Gem</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">A hidden gem at the foot of the Yatsugatake mountains: three private homes in Fujimi, Nagano, for stays of one to eight weeks.</p>
+      <h2 class="sh-title" style="color:var(--navy);">Maybe Everyday Life Is the Real Luxury</h2>
+      <p class="sh-sub" style="color:var(--ink-soft);">A hidden gem of a highland town ringed by mountains: three private homes in Fujimi, Nagano, for stays of one to eight weeks.</p>
     </div>
     <div class="ls-body">
-      <p>Fujimi is a small town at the foot of the Yatsugatake mountains, about 1,000&nbsp;m above sea level: a hidden gem, one step away from Japan's busy tourist spots. With fewer people around, ordinary days simply carry on — a morning walk, work or reading in the afternoon, a little shopping in the early evening.</p>
+      <p>Fujimi is a highland town ringed by mountains, about 1,000&nbsp;m above sea level. It is not a famous tourist destination, and that is the point. Ordinary days simply carry on — a morning walk, work or reading in the afternoon, a little shopping in the early evening. Living an everyday life in this town may be the real luxury.</p>
       <p>We named 8weeks after our own story. In 2020 our family came here from the city, lived here for eight weeks, and decided to stay. We invite you to try life in this town the same way, for anywhere from one to eight weeks.</p>
-      <p data-claim="longstay-satisfaction">Few people have heard of the town, yet our guests write that they “wished we stayed longer” and “felt right at home from the moment we arrived.” Each of the three homes is rented to one party only, with a kitchen, Wi-Fi and a desk for work. Nightly rates go down for stays of 7 nights or more and of 28 nights or more.</p>
+      <div class="ls-days">
+        <h3>A day here might look like this</h3>
+        <dl>
+          <dt>Morning</dt><dd>A walk with the mountains in view.</dd>
+          <dt>Daytime</dt><dd>Work at a desk with Wi-Fi. Read a book.</dd>
+          <dt>Evening</dt><dd>Do some shopping and cook dinner in the kitchen. 8weeks Studio is on Fujimi's shopping street, close to a craft liquor shop, a coffee roaster, a bookshop and a record shop.</dd>
+          <dt>Days off</dt><dd>Take the train to the sake breweries of Suwa (8weeks Studio is a 3-minute walk from Fujimi Station). In winter, ski at Fujimi Panorama Resort (about 3 minutes by car from 8weeks Fujimi, about 5 from 8weeks Quriu).</dd>
+          <dt>Night</dt><dd>Light the wood stove at 8weeks Quriu, or play the grand piano at 8weeks Fujimi. At 8weeks Fujimi and 8weeks Quriu, there is room for a fire outdoors too.</dd>
+        </dl>
+      </div>
+      <p>Online orders arrive in a day, so even on a long stay, you will not find daily life inconvenient.</p>
+      <p data-claim="longstay-satisfaction">Our guests write that they “wished we stayed longer” and “felt right at home from the moment we arrived.” Each of the three homes is rented to one party only, with a kitchen, Wi-Fi and a desk for work. Nightly rates go down for stays of 7 nights or more and of 28 nights or more.</p>
     </div>
     <div class="ls-links">
       <a class="lp-area-link" href="#spaces">See the three homes<span aria-hidden="true">↓</span></a>
@@ -926,7 +944,9 @@
       <dd>All three homes have Wi-Fi and a desk for work.</dd>
       <dt>Are there shops nearby?</dt>
       <dd>8weeks Studio is on Fujimi's shopping street, close to a craft liquor shop, a coffee roaster, a bookshop and a record shop. From 8weeks Fujimi and 8weeks Quriu, a car is handy for shopping too.</dd>
-      <dt>How might I spend my days in a hidden-gem town?</dt>
+      <dt>Will a long stay feel inconvenient?</dt>
+      <dd>Online orders arrive in a day. All three homes have a kitchen, Wi-Fi and a desk for work.</dd>
+      <dt>How might I spend my days in a highland town?</dt>
       <dd>Browsing the shopping street, a train trip to the sake breweries of Suwa, and skiing at Fujimi Panorama Resort (about 3 minutes by car from 8weeks Fujimi, about 5 from 8weeks Quriu). There is room for a fire outdoors at 8weeks Fujimi and 8weeks Quriu, and a grand piano in the living room at 8weeks Fujimi.</dd>
       <dt>What is winter like?</dt>
       <dd>The town sits at about 1,000&nbsp;m. 8weeks Quriu has a wood stove.</dd>
