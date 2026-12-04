@@ -21,13 +21,189 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LodgingBusiness",
-    "name": "8weeks Stay",
-    "description": "長野県富士見町の標高1000mに位置する3つの貸別荘。移住体験や長期滞在が可能な宿泊施設。",
-    "url": "https://8weeksfujimi.github.io/8weeks-LP/",
-    "email": "8weeks.fujimi@gmail.com",
-    "address": { "@type": "PostalAddress", "addressLocality": "諏訪郡富士見町", "addressRegion": "長野県", "postalCode": "399-0211", "streetAddress": "富士見9736番地1", "addressCountry": "JP" },
-    "parentOrganization": { "@type": "Organization", "name": "8weeks合同会社" }
+    "@graph": [
+      {
+        "@type": "LodgingBusiness",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business",
+        "name": "8weeks Stay",
+        "description": "山に囲まれた高原の町、長野県富士見町（標高約1,000m）で、1週間から8週間、普段どおりに暮らすように泊まれる貸切の宿。Fujimi、Quriu、Studio の3つの家。",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/",
+        "email": "8weeks.fujimi@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "諏訪郡富士見町",
+          "addressRegion": "長野県",
+          "postalCode": "399-0211",
+          "streetAddress": "富士見9736番地1",
+          "addressCountry": "JP"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "8weeks合同会社"
+        },
+        "checkinTime": "15:00",
+        "checkoutTime": "11:00",
+        "petsAllowed": false,
+        "smokingAllowed": false,
+        "availableLanguage": [
+          "ja",
+          "en"
+        ],
+        "containsPlace": [
+          {
+            "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/fujimi.html#home"
+          },
+          {
+            "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/quriu.html#home"
+          },
+          {
+            "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/studio.html#home"
+          }
+        ]
+      },
+      {
+        "@type": "House",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/fujimi.html#home",
+        "name": "8weeks Fujimi",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/stays/fujimi.html",
+        "description": "森の中に建つ、グランドピアノのある一棟貸切の家。家族で暮らした家をお貸ししています。ロングステイ歓迎。",
+        "containedInPlace": {
+          "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business"
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 64,
+          "unitCode": "MTK"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 5
+        },
+        "petsAllowed": false,
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wi-Fi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "仕事用の机",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "キッチン",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "無料駐車場",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "グランドピアノ",
+            "value": true
+          }
+        ]
+      },
+      {
+        "@type": "Accommodation",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/quriu.html#home",
+        "name": "8weeks Quriu",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/stays/quriu.html",
+        "description": "八ヶ岳を望む、薪ストーブのある120㎡のフロア貸切。2階はオーナーの住まいで、入口は完全に別。",
+        "containedInPlace": {
+          "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business"
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 120,
+          "unitCode": "MTK"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 2,
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 6
+        },
+        "petsAllowed": false,
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wi-Fi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "仕事用の机",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "キッチン",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "無料駐車場",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "薪ストーブ",
+            "value": true
+          }
+        ]
+      },
+      {
+        "@type": "Apartment",
+        "@id": "https://8weeksfujimi.github.io/8weeks-LP/stays/studio.html#home",
+        "name": "8weeks Studio",
+        "url": "https://8weeksfujimi.github.io/8weeks-LP/stays/studio.html",
+        "description": "富士見駅から歩いて3分、富士見商店街のリノベーションしたフラット。車がなくても滞在できる。",
+        "containedInPlace": {
+          "@id": "https://8weeksfujimi.github.io/8weeks-LP/#business"
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 63,
+          "unitCode": "MTK"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "occupancy": {
+          "@type": "QuantitativeValue",
+          "maxValue": 4
+        },
+        "petsAllowed": false,
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Wi-Fi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "仕事用の机",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "キッチン",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "無料駐車場",
+            "value": true
+          }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,6 +241,23 @@
       .lp-space > div:last-child > a { order: 5; justify-self: start; }
     }
     @media (prefers-reduced-motion: reduce) { .lp-scroll-hint::after { animation: none; } }
+
+    /* ---- 長期滞在の節・よくある質問 ---- */
+    .ls-nb { display: inline-block; }
+    .ls-body p { margin: 0 0 1.6em; font-size: 0.98rem; line-height: 2.2; color: var(--ink); }
+    .ls-days { margin: 8px 0 2.2em; padding: 30px 28px 10px; background: var(--white); border: 1px solid var(--line); }
+    .ls-days h3 { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; letter-spacing: 0.12em; color: var(--navy); margin: 0 0 18px; text-align: center; }
+    .ls-days dl { margin: 0; }
+    .ls-days dt { font-family: var(--serif); font-size: 0.9rem; letter-spacing: 0.14em; color: var(--navy-2); margin: 0; padding-top: 14px; border-top: 1px solid var(--line); }
+    .ls-days dt:first-child { border-top: 0; padding-top: 0; }
+    .ls-days dd { margin: 4px 0 14px; font-size: 0.93rem; line-height: 2; color: var(--ink); }
+    @media (min-width: 640px) { .ls-days dl { display: grid; grid-template-columns: 7.5em 1fr; } .ls-days dt { padding-top: 14px; } .ls-days dd { margin: 0; padding: 14px 0; border-top: 1px solid var(--line); } .ls-days dt:first-child, .ls-days dt:first-child + dd { border-top: 0; padding-top: 0; } }
+    .ls-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 34px; margin-top: 18px; }
+    .ls-faq { margin: 48px 0 0; border-top: 1px solid var(--line); }
+    .ls-faq dt { font-family: var(--serif); font-weight: 500; font-size: 1.02rem; letter-spacing: 0.08em; line-height: 1.8; color: var(--navy); padding: 26px 0 8px 2em; position: relative; }
+    .ls-faq dt::before { content: 'Q'; position: absolute; left: 0; top: 26px; color: var(--navy-2); }
+    .ls-faq dd { margin: 0; padding: 0 0 26px 2em; border-bottom: 1px solid var(--line); font-size: 0.92rem; line-height: 2.05; color: var(--ink-soft); }
+    .ls-faq a { color: var(--navy); border-bottom: 1px solid var(--line); }
 
     /* ---- Design-system primitives baked in as static CSS ---- */
     .ds-btn { display: inline-block; font-family: var(--sans); font-size: 0.82rem; letter-spacing: var(--tracking-btn); padding: var(--btn-pad); border: 1px solid transparent; border-radius: 0; cursor: pointer; background: transparent; transition: background var(--dur-hover), color var(--dur-hover), border-color var(--dur-hover), opacity var(--dur-hover); text-decoration: none; line-height: 1.6; }
@@ -439,6 +632,36 @@
   </div>
 </section>
 
+<!-- ============ Long stay ============ -->
+<section id="longstay" style="background:var(--washi); padding:110px 24px; border-bottom:1px solid var(--line);" data-screen-label="Long Stay">
+  <div style="max-width:720px; margin:0 auto;">
+    <div style="text-align:center; margin-bottom:48px;">
+      <h2 class="sh-title" style="color:var(--navy);"><span class="ls-nb">普段の生活が、</span><span class="ls-nb">本当の豊かさ</span><span class="ls-nb">なのかもしれない</span></h2>
+      <p class="sh-sub" style="color:var(--ink-soft);"><span class="ls-nb">山に囲まれた高原の町、</span><span class="ls-nb">長野県富士見町の3つの貸切の家に、</span><span class="ls-nb">1週間から8週間。</span></p>
+    </div>
+    <div class="ls-body">
+      <p>富士見町は、山に囲まれた、標高約1,000mの高原の町です。人気の観光地ではありません。そうじゃないから、いい。朝の散歩、昼の仕事や読書、夕方の買い物と、普段どおりの毎日がそのまま続きます。この町で普段の生活をすること。それが本当の豊かさなのかもしれません。</p>
+      <p>8weeks という名前は、私たち家族が2020年に都市からこの町へ来て、8週間暮らしてみて移住を決めたことから付けました。同じように、1週間から8週間、この町の暮らしを試してみてください。</p>
+      <div class="ls-days">
+        <h3>たとえば、こんな毎日</h3>
+        <dl>
+          <dt>朝</dt><dd>山を眺めながら、歩く。</dd>
+          <dt>昼</dt><dd>Wi-Fi のある机で、仕事をする。本を読む。</dd>
+          <dt>夕方</dt><dd>買い物をして、キッチンで夕食をつくる。Studio は富士見商店街の中にあり、クラフト酒屋、焙煎所、本屋、レコード屋が近くにあります。</dd>
+          <dt>休みの日</dt><dd>電車で、諏訪の酒蔵をめぐる（Studio は富士見駅から歩いて3分）。冬は、富士見パノラマリゾートでスキー（Fujimi から車で約3分、Quriu から約5分）。</dd>
+          <dt>夜</dt><dd>Quriu では、薪ストーブに火を入れて。Fujimi では、グランドピアノを。Fujimi と Quriu では、焚き火も。</dd>
+        </dl>
+      </div>
+      <p>ネット通販は1日で届くので、長く滞在しても、暮らしに不便はありません。</p>
+      <p data-claim="longstay-satisfaction">泊まった方からは「もっと長くいたかった」「すぐに我が家のようにくつろげました」という声をいただいています。3つの家はどれも一組だけの貸切で、キッチン、Wi-Fi、仕事ができる机があります。7泊以上と28泊以上で、1泊あたりの料金が下がります。</p>
+    </div>
+    <div class="ls-links">
+      <a class="lp-area-link" href="#spaces">3つの家を見る<span aria-hidden="true">↑</span></a>
+      <a class="lp-area-link" href="booking.html#plan"><span><span class="ls-nb">1週間から8週間までの</span><span class="ls-nb">合計を見る</span></span><span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ Guest Voices ============ -->
 <section id="voices" style="background:var(--washi); padding:110px 24px;" data-screen-label="Guest Voices">
   <div style="max-width:1200px; margin:0 auto;">
@@ -543,6 +766,42 @@
         <p style="font-size:0.9rem; line-height:2.25; color:var(--ink-soft); margin:0;">2020年に家族で富士見町へ移住。八ヶ岳の麓での暮らしの豊かさを、訪れる方にもそのまま感じていただけるよう、三つの空間を整えています。移住のこと、季節ごとの町のおすすめも、どうぞ気軽に。</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="background:var(--white); padding:110px 24px;" data-screen-label="FAQ">
+  <div style="max-width:760px; margin:0 auto;">
+    <div style="text-align:center;">
+      <h2 class="sh-title" style="color:var(--navy);">よくある質問</h2>
+      <p class="sh-sub" style="color:var(--ink-soft);"><span class="ls-nb">しばらく暮らすように泊まる方から、</span><span class="ls-nb">よくいただく質問</span></p>
+    </div>
+    <dl class="ls-faq">
+      <dt>どのくらいの期間、泊まれますか？</dt>
+      <dd>日数は自由に選べます。<a href="booking.html#plan">ご予約の案内</a>で、家と着く日と人数を選ぶと、1週間から8週間までの合計を見比べられます。</dd>
+      <dt>長く泊まると安くなりますか？</dt>
+      <dd>7泊以上と28泊以上で、1泊あたりの料金が下がります。清掃料は、1回の滞在ごとに5,450円です。</dd>
+      <dt>滞在中の清掃はありますか？</dt>
+      <dd>フロント、朝食、毎日の清掃はありません。</dd>
+      <dt>仕事はできますか？</dt>
+      <dd>3つの家とも、Wi-Fi と仕事用の机があります。</dd>
+      <dt>車は要りますか？</dt>
+      <dd>Studio は富士見駅から歩いて3分で、車がなくても泊まれます。Fujimi と Quriu は駅から離れているので、車があると便利です。3つの家とも、無料の駐車場があります。都心からは約2時間です。</dd>
+      <dt>買い物は近いですか？</dt>
+      <dd>Studio は富士見商店街の中にあり、クラフト酒屋、焙煎所、本屋、レコード屋が近くにあります。Fujimi と Quriu は、買い物にも車があると便利です。</dd>
+      <dt>長く滞在して、不便はありませんか？</dt>
+      <dd>ネット通販は1日で届きます。3つの家には、キッチン、Wi-Fi、仕事用の机があります。</dd>
+      <dt>高原の町で、どんなふうに過ごせますか？</dt>
+      <dd>商店街での買い物、電車で諏訪の酒蔵めぐり、富士見パノラマリゾートでのスキー（Fujimi から車で約3分、Quriu から約5分）。Fujimi と Quriu では焚き火も。Fujimi の居間にはグランドピアノがあります。</dd>
+      <dt>冬の暮らしはどうですか？</dt>
+      <dd>標高約1,000mの町です。Quriu には薪ストーブがあります。</dd>
+      <dt>子ども連れでも過ごせますか？</dt>
+      <dd>Fujimi は、私たちが娘と暮らしてきた家で、絵本や楽器、おもちゃをそろえています。Quriu も、小さなお子さんと安心して過ごしていただけます。</dd>
+      <dt>移住の相談はできますか？</dt>
+      <dd>できます。ホストの Rei が、移住のことや、季節ごとの町のおすすめにお答えします。</dd>
+      <dt>キャンセルはできますか？</dt>
+      <dd>チェックインの5日前までは、無料でキャンセルできます（28泊以上は30日前まで）。</dd>
+    </dl>
   </div>
 </section>
 
