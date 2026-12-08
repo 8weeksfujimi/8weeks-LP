@@ -25,6 +25,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://8weeksfujimi.github.io/8weeks-LP/slow-stay.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://8weeksfujimi.github.io/8weeks-LP/slow-stay-en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://8weeksfujimi.github.io/8weeks-LP/fujimimachi-hotel.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
