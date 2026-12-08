@@ -537,6 +537,55 @@
       .pr-ladder.is-scrolly .pr-ladder-ticks { margin-top: 22px; }
       .pr-ladder.is-scrolly .pr-ladder-next { margin-top: 14px; }
     }
+    /* ---- 写真を主役にしたトップ ---- */
+    .pf-sec { padding: 120px 24px; background: var(--washi); }
+    .pf-word { max-width: 560px; margin: 0 auto; text-align: center; font-family: var(--serif); color: var(--ink); }
+    .pf-word p { font-size: 1rem; line-height: 2.5; letter-spacing: 0.08em; margin: 0 0 1.8em; }
+    .pf-word .pf-small { font-size: 0.86rem; color: var(--ink-soft); margin: 0; }
+    .pf-stays { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .pf-stay { display: block; color: var(--navy); text-align: center; }
+    .pf-stay figure { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--line); }
+    .pf-stay img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s ease; }
+    .pf-stay:hover img { transform: scale(1.03); }
+    .pf-stay h3 { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; letter-spacing: 0.14em; margin: 22px 0 6px; }
+    .pf-stay span { font-size: 0.76rem; letter-spacing: 0.12em; color: var(--ink-soft); }
+    .pf-wide { position: relative; height: 70vh; min-height: 380px; overflow: hidden; }
+    .pf-wide img { width: 100%; height: 100%; object-fit: cover; }
+    .pf-wide a { position: absolute; left: 50%; bottom: 36px; transform: translateX(-50%); font-family: var(--serif); font-size: 0.9rem; letter-spacing: 0.2em; color: #fff; border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 4px; text-shadow: 0 1px 12px rgba(1,38,83,0.6); }
+    .pf-title { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; letter-spacing: 0.2em; color: var(--navy); text-align: center; margin: 0 0 44px; }
+    .pf-book { max-width: 640px; margin: 0 auto; border-top: 1px solid var(--line); }
+    .pf-book-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+    .pf-book-row h4 { font-family: var(--serif); font-weight: 500; font-size: 1rem; letter-spacing: 0.12em; color: var(--navy); margin: 0; }
+    .pf-book-row .lp-book-actions { display: flex; align-items: center; gap: 18px; }
+    .pf-book-row .lp-cta-sub { color: var(--ink-soft); font-size: 0.8rem; border-bottom: 1px solid var(--line); }
+    .pf-note { max-width: 640px; margin: 22px auto 0; font-size: 0.8rem; line-height: 2; color: var(--ink-soft); text-align: center; }
+    .pf-more { max-width: 640px; margin: 36px auto 0; }
+    .pf-more details { border-top: 1px solid var(--line); }
+    .pf-more details:last-child { border-bottom: 1px solid var(--line); }
+    .pf-more summary { cursor: pointer; list-style: none; padding: 18px 0; font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.12em; color: var(--navy); display: flex; justify-content: space-between; }
+    .pf-more summary::-webkit-details-marker { display: none; }
+    .pf-more summary::after { content: '+'; color: var(--ink-soft); }
+    .pf-more details[open] summary::after { content: '−'; }
+    .pf-more ul { margin: 0 0 20px; padding-left: 1.2em; font-size: 0.86rem; line-height: 2.1; color: var(--ink); }
+    .pf-more .lp-faq { margin: 0 0 24px; border-top: 0; }
+    .pf-links { display: flex; justify-content: center; gap: 14px 28px; flex-wrap: wrap; margin-top: 56px; }
+    .pf-links a { font-size: 0.8rem; letter-spacing: 0.1em; color: var(--ink-soft); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+    @media (max-width: 860px) {
+      .pf-sec { padding: 88px 20px; }
+      .pf-stays { grid-template-columns: 1fr; gap: 56px; }
+      .pf-stay figure { aspect-ratio: 4 / 3; }
+      .pf-wide { height: 52vh; }
+    }
+    .pf-read { font-family: var(--serif); font-size: 0.92rem; letter-spacing: 0.18em; color: var(--navy); border-bottom: 1px solid var(--navy); padding-bottom: 4px; }
+    .pf-lead { font-family: var(--serif); text-align: center; font-size: 0.9rem; letter-spacing: 0.14em; color: var(--ink-soft); margin: 0 0 48px; }
+    .st-wrap { max-width: 620px; margin: 0 auto; }
+    .st-wrap p { font-family: var(--serif); font-size: 1rem; line-height: 2.5; letter-spacing: 0.06em; color: var(--ink); margin: 0 0 1.6em; }
+    .st-photo { margin: 72px 0; }
+    .st-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+    .st-head { padding: 160px 24px 40px; text-align: center; background: var(--washi); }
+    .st-head h1 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; letter-spacing: 0.24em; color: var(--navy); margin: 0; }
+    .st-head p { font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 14px 0 0; }
+    .st-end { text-align: center; margin-top: 64px; }
   </style>
 </head>
 <body>
@@ -549,9 +598,8 @@
   <nav class="lp-nav" style="display:flex; align-items:center; gap:28px;">
     <span class="lp-nav-main" id="lp-menu">
       <a href="#spaces" class="lp-nav-link">Spaces</a>
+      <a href="story-en.html" class="lp-nav-link">Story</a>
       <a href="gallery.html" class="lp-nav-link">Gallery</a>
-      <a href="#voices" class="lp-nav-link">Voices</a>
-      <a href="#location" class="lp-nav-link">Location</a>
       <a href="archive.html" class="lp-nav-link">Archive</a>
       <a href="#booking" class="lp-nav-link">Booking</a>
     </span>
@@ -580,349 +628,92 @@
     </div>
     <h1 style="font-family:var(--serif); font-weight:500; font-size:clamp(2.2rem, 5.4vw, 3.8rem); letter-spacing:0.14em; line-height:1.5; text-shadow:0 2px 30px rgba(1,38,83,0.6); margin:0;">8weeks Stay<span class="lp-h1-sub">Private vacation rentals in Fujimi, Nagano, Japan</span></h1>
     <p style="margin-top:14px; font-size:clamp(0.84rem, 1.5vw, 0.98rem); letter-spacing:0.18em; color:rgba(255,255,255,0.86);">A quiet place to stay at the foot of the Yatsugatake mountains</p>
-    <p style="margin-top:12px; font-size:0.72rem; letter-spacing:0.3em; text-transform:uppercase; color:rgba(255,255,255,0.65);">1000m Elevation · About 2 hours from Tokyo</p>
   </div>
-  <div style="position:absolute; bottom:110px; left:50%; transform:translateX(-50%); z-index:3; display:flex; gap:12px;">
+  <div style="position:absolute; bottom:40px; left:50%; transform:translateX(-50%); z-index:3; display:flex; gap:12px;">
     <button class="hero-dot" data-idx="0" aria-label="slide 1" style="width:9px; height:9px; border-radius:50%; cursor:pointer; border:none; padding:0; background:var(--moon); transform:scale(1.25); transition:background 0.3s, transform 0.3s;"></button>
     <button class="hero-dot" data-idx="1" aria-label="slide 2" style="width:9px; height:9px; border-radius:50%; cursor:pointer; border:none; padding:0; background:rgba(255,255,255,0.45); transition:background 0.3s, transform 0.3s;"></button>
     <button class="hero-dot" data-idx="2" aria-label="slide 3" style="width:9px; height:9px; border-radius:50%; cursor:pointer; border:none; padding:0; background:rgba(255,255,255,0.45); transition:background 0.3s, transform 0.3s;"></button>
   </div>
-  <div class="lp-scroll-hint" style="position:absolute; bottom:34px; left:50%; transform:translateX(-50%); z-index:2; color:rgba(255,255,255,0.75); font-size:0.68rem; letter-spacing:0.3em; text-align:center;">SCROLL</div>
 </section>
 
-<!-- ============ Trust bar ============ -->
-<div style="background:var(--navy); border-top:1px solid rgba(255,255,255,0.12); color:rgba(255,255,255,0.9); padding:16px 24px;">
-  <div style="max-width:1080px; margin:0 auto; display:flex; justify-content:center; gap:12px clamp(24px, 6vw, 72px); font-size:0.82rem; letter-spacing:0.1em; flex-wrap:wrap;">
-    <div><a href="#booking" class="lp-trust-link" data-claim="direct-rate">Book direct: about 5% less than Airbnb</a></div>
+<!-- ============ About us ============ -->
+<section id="about" class="pf-sec" data-screen-label="About us">
+  <div class="pf-word">
+    <h2 class="pf-title">About us</h2>
+    <p>In 2020 we moved here from the city with our daughter, who was one at the time. Fujimi won us over, and within eight weeks we had decided to live here.</p>
+    <p>Fujimi is a highland town about 1,000&nbsp;m up, surrounded by mountains. It isn't a popular tourist destination. Perhaps that is exactly what makes it good. Perhaps that is why we felt we could make our home here.</p>
+    <p><a class="pf-read" href="story-en.html">Read our story</a></p>
   </div>
+</section>
+
+<!-- ============ Stays ============ -->
+<section id="spaces" class="pf-sec" style="padding-top:0;" data-screen-label="Stays">
+  <p class="pf-lead">Three private homes. Stay from one week to eight.</p>
+  <div class="pf-stays">
+    <a class="pf-stay" href="https://beds24.com/booking2.php?propid=370159&amp;lang=en&amp;referer=lp-en-spaces" data-book="direct" data-property="fujimi" data-pos="spaces">
+      <figure><img src="assets/photos/fujimi_living.jpg" alt="The living room at 8weeks Fujimi, with a grand piano and a round table" style="object-position:center 62%;" loading="lazy"></figure>
+      <h3>8weeks Fujimi</h3>
+      <span>A house in the forest · up to 5 guests</span>
+    </a>
+    <a class="pf-stay" href="https://beds24.com/booking2.php?propid=370160&amp;lang=en&amp;referer=lp-en-spaces" data-book="direct" data-property="quriu" data-pos="spaces">
+      <figure><img src="assets/photos/quriu_snow_exterior.jpeg" alt="8weeks Quriu at dusk in the snow" loading="lazy"></figure>
+      <h3>8weeks Quriu</h3>
+      <span>A floor with mountain views · up to 6 guests</span>
+    </a>
+    <a class="pf-stay" href="https://beds24.com/booking2.php?propid=370161&amp;lang=en&amp;referer=lp-en-spaces" data-book="direct" data-property="studio" data-pos="spaces">
+      <figure><img src="assets/photos/studio_interior.jpeg" alt="The living room at 8weeks Studio" loading="lazy"></figure>
+      <h3>8weeks Studio</h3>
+      <span>On the shopping street by the station · up to 4 guests</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ Wide photo ============ -->
+<div class="pf-wide" data-screen-label="Wide photo">
+  <img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2243.jpg" alt="8weeks Fujimi among the trees" loading="lazy">
+  <a href="gallery.html">See the photos</a>
 </div>
 
-<!-- ============ Philosophy ============ -->
-<section style="background:var(--navy); color:rgba(255,255,255,0.92); padding:110px 24px;" data-screen-label="Philosophy">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--white); margin-bottom:0;">The Eight Weeks It Took to Call This Home</h2>
-    </div>
-    <div style="display:flex; align-items:center; justify-content:center; gap:22px; margin:42px 0 48px;" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFF100" stroke-width="1.2" opacity="0.5"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M15 2a10 10 0 1 0 0 20 12.2 12.2 0 0 1 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="#FFF100"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M9 2a10 10 0 1 1 0 20 12.2 12.2 0 0 0 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFF100" stroke-width="1.2" opacity="0.5"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M15 2a10 10 0 1 0 0 20 12.2 12.2 0 0 1 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="#FFF100"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M9 2a10 10 0 1 1 0 20 12.2 12.2 0 0 0 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFF100" stroke-width="1.2" opacity="0.5"/></svg>
-    </div>
-    <div style="max-width:640px; margin:0 auto; text-align:center; font-size:0.98rem; line-height:2.4;">
-      <p>In 2020, we left city life behind and moved here with our one-year-old daughter. Fujimi-machi captivated us so completely that we decided to make it home within eight weeks. We named this place &quot;8weeks&quot; in the hope that every guest who stays might feel just as we did — &quot;I want to stay here.&quot;</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ How long will you stay ============ -->
-<section id="ladder" class="pr-ladder" aria-labelledby="ladder-title">
-  <div class="pr-ladder-stage">
-    <img class="pr-ladder-bg" src="assets/photos/quriu_exterior.jpeg" alt="" width="800" height="533" loading="lazy" aria-hidden="true">
-    <div class="pr-ladder-veil" aria-hidden="true"></div>
-    <div class="pr-ladder-inner">
-      <div class="pr-ladder-head">
-        <p class="pr-kicker pr-kicker-on-navy" lang="en">HOW LONG WILL YOU STAY?</p>
-        <h2 class="pr-ladder-title" id="ladder-title"><span class="nb">The longer you stay,</span> <span class="nb">the closer you get to this town.</span></h2>
+<!-- ============ Booking ============ -->
+<section id="booking" class="pf-sec" style="background:var(--white);" data-screen-label="Booking">
+  <h2 class="pf-title">Reservations</h2>
+  <div class="pf-book">
+    <div class="pf-book-row">
+      <h4>8weeks Fujimi</h4>
+      <div class="lp-book-actions">
+        <a class="ds-btn ds-btn-primary ds-btn-sm" href="https://beds24.com/booking2.php?propid=370159&amp;lang=en&amp;referer=lp-en-booking" data-book="direct" data-property="fujimi" data-pos="booking">Book direct</a>
+        <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="booking">Airbnb</a>
       </div>
-      <div class="pr-ladder-body">
-        <div class="pr-cal-wrap" aria-hidden="true">
-          <div class="pr-cal"></div>
-          <div class="pr-cal-count"><b>1</b><span>DAY</span></div>
-        </div>
-        <ol class="pr-ladder-steps">
-          <li class="pr-ladder-step is-active">
-            <span class="pr-ladder-dur" lang="en">1 DAY</span>
-            <p class="pr-ladder-en" lang="en">A day trip makes you <em>a visitor.</em></p>
-            <p class="pr-ladder-ja">Ski, then drive home.</p>
-          </li>
-          <li class="pr-ladder-step">
-            <span class="pr-ladder-dur" lang="en">3 DAYS</span>
-            <p class="pr-ladder-en" lang="en">Three days make you <em>want to come back.</em></p>
-            <p class="pr-ladder-ja">Choose your day and time to leave, and skip the traffic.<br>The kind of trip you want to repeat.</p>
-          </li>
-          <li class="pr-ladder-step">
-            <span class="pr-ladder-dur" lang="en">1 WEEK</span>
-            <p class="pr-ladder-en" lang="en">One week makes you <em>a regular,</em> and <em>96% sure</em> <span class="nb">of a bluebird day.</span></p>
-            <p class="pr-ladder-ja">Find your regular spot in town,<br>and a 96% chance of a full day of sunshine.*</p>
-            <p class="pr-ladder-src">* A full day of sunshine = a day with 8+ hours of sunshine. Calculated from Japan Meteorological Agency observations at Suwa (December–March, 2015–2025). 43% for a single day, 78% for three.</p>
-          </li>
-          <li class="pr-ladder-step">
-            <span class="pr-ladder-dur" lang="en">8 WEEKS</span>
-            <p class="pr-ladder-en" lang="en"><strong>8weeks Stay</strong> makes you <em>live here.</em></p>
-            <p class="pr-ladder-ja">Explore Hakuba and Myoko from here.<br>Live the best winter of your life.</p>
-            <a class="pr-ladder-next" href="#spaces">See the three spaces <span aria-hidden="true">↓</span></a>
-          </li>
-        </ol>
+    </div>
+    <div class="pf-book-row">
+      <h4>8weeks Quriu</h4>
+      <div class="lp-book-actions">
+        <a class="ds-btn ds-btn-primary ds-btn-sm" href="https://beds24.com/booking2.php?propid=370160&amp;lang=en&amp;referer=lp-en-booking" data-book="direct" data-property="quriu" data-pos="booking">Book direct</a>
+        <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="booking">Airbnb</a>
       </div>
-      <div class="pr-ladder-ticks" aria-hidden="true" lang="en">
-        <span class="pr-ladder-tick is-on">1 DAY</span>
-        <span class="pr-ladder-tick">3 DAYS</span>
-        <span class="pr-ladder-tick">1 WEEK</span>
-        <span class="pr-ladder-tick">8 WEEKS</span>
+    </div>
+    <div class="pf-book-row">
+      <h4>8weeks Studio</h4>
+      <div class="lp-book-actions">
+        <a class="ds-btn ds-btn-primary ds-btn-sm" href="https://beds24.com/booking2.php?propid=370161&amp;lang=en&amp;referer=lp-en-booking" data-book="direct" data-property="studio" data-pos="booking">Book direct</a>
+        <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="booking">Airbnb</a>
       </div>
     </div>
   </div>
-</section>
-
-<!-- ============ Three Spaces ============ -->
-<section id="spaces" style="background:var(--white); padding:110px 24px;" data-screen-label="Three Spaces">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Three Spaces</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">Three private stays in Fujimi, each with its own character</p>
-    </div>
-    <div style="display:flex; flex-direction:column; gap:90px; margin-top:70px;">
-
-      <div class="lp-space" style="display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
-        <div style="position:relative; overflow:hidden; aspect-ratio:4 / 3; order:0;">
-          <img src="assets/photos/fujimi_living.jpg" alt="8weeks Fujimi" class="lp-space-img" style="width:100%; height:100%; object-fit:cover; transition:transform 1.4s ease;">
-        </div>
-        <div>
-          <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">01</span>
-          <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;">8weeks Fujimi</h3>
-          <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            2 bedrooms · up to 5 guests
-          </p>
-          <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:10px;">A private forest villa with a grand piano</p>
-          <p class="lp-space-meta">Entire house · Free parking · About 3 min by car to Fujimi Panorama Resort</p>
-          <div class="lp-cta">
-            <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370159&amp;lang=en&amp;referer=lp-en-spaces" data-book="direct" data-property="fujimi" data-pos="spaces">Book direct</a>
-            <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="spaces">Book on Airbnb</a>
-            <p class="lp-cta-note" data-claim="direct-rate">Booking direct costs about 5% less than Airbnb</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="lp-space" style="display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
-        <div style="position:relative; overflow:hidden; aspect-ratio:4 / 3; order:2;">
-          <img src="assets/photos/quriu_snow_exterior.jpeg" alt="8weeks Quriu at dusk in the snow, with its windows lit" width="800" height="533" loading="lazy" class="lp-space-img" style="width:100%; height:100%; object-fit:cover; transition:transform 1.4s ease;">
-        </div>
-        <div>
-          <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">02</span>
-          <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;">8weeks Quriu</h3>
-          <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            2 bedrooms · up to 6 guests
-          </p>
-          <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:10px;">A full floor over 100m², with mountain views, perfect for multiple families</p>
-          <p class="lp-space-meta">Private floor · Wood stove · Free parking · About 5 min by car to Fujimi Panorama Resort</p>
-          <div class="lp-cta">
-            <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370160&amp;lang=en&amp;referer=lp-en-spaces" data-book="direct" data-property="quriu" data-pos="spaces">Book direct</a>
-            <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="spaces">Book on Airbnb</a>
-            <p class="lp-cta-note" data-claim="direct-rate">Booking direct costs about 5% less than Airbnb</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="lp-space" style="display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
-        <div style="position:relative; overflow:hidden; aspect-ratio:4 / 3; order:0;">
-          <img src="assets/photos/studio_interior.jpeg" alt="The living room at 8weeks Studio: wooden walls, with the kitchen and dining area beyond" width="800" height="533" loading="lazy" class="lp-space-img" style="width:100%; height:100%; object-fit:cover; transition:transform 1.4s ease;">
-        </div>
-        <div>
-          <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">03</span>
-          <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;">8weeks Studio</h3>
-          <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            2 bedrooms · up to 4 guests
-          </p>
-          <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:10px;">A renovated flat on Fujimi's shopping street — no car needed</p>
-          <p class="lp-space-meta">3-min walk from JR Fujimi Station · Free parking</p>
-          <div class="lp-cta">
-            <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370161&amp;lang=en&amp;referer=lp-en-spaces" data-book="direct" data-property="studio" data-pos="spaces">Book direct</a>
-            <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="spaces">Book on Airbnb</a>
-            <p class="lp-cta-note" data-claim="direct-rate">Booking direct costs about 5% less than Airbnb</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ Gallery ============ -->
-<section id="gallery" style="background:var(--white); padding:110px 24px;" data-screen-label="Gallery">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Property Gallery</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">Special moments spent in tranquil spaces at the foot of Yatsugatake</p>
-    </div>
-    <div class="lp-gallery-grid" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:48px;">
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/fujimi_living.jpg" alt="The living room at 8weeks Fujimi, with a grand piano and a round wooden table" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/quriu_view.jpeg" alt="A bedroom at 8weeks Quriu with two wooden beds" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/studio_bedroom.jpeg" alt="The tatami bedroom at 8weeks Studio, seen through sliding doors" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/quriu_exterior.jpeg" alt="A winter morning at 8weeks Quriu: snow-covered mountains beyond a garden lamp" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-    </div>
-    <div style="display:flex; justify-content:center; margin-top:34px;">
-      <a href="gallery.html"><button type="button" class="ds-btn ds-btn-outline">View more photos</button></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Long stay ============ -->
-<section id="longstay" style="background:var(--washi); padding:110px 24px; border-bottom:1px solid var(--line);" data-screen-label="Long Stay">
-  <div style="max-width:720px; margin:0 auto;">
-    <div style="text-align:center; margin-bottom:48px;">
-      <h2 class="sh-title" style="color:var(--navy);">Maybe Everyday Life Is the Real Luxury</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">A hidden gem of a highland town ringed by mountains: three private homes in Fujimi, Nagano, for stays of one to eight weeks.</p>
-    </div>
-    <div class="ls-body">
-      <p>Fujimi is a highland town ringed by mountains, about 1,000&nbsp;m above sea level. It is not a famous tourist destination. Perhaps that is exactly what makes it good — and perhaps that is why we felt we could make our home here. Ordinary days simply carry on — a morning walk, work or reading in the afternoon, a little shopping in the early evening. Living an everyday life in this town may be the real luxury — or so we believe.</p>
-      <p>We named 8weeks after our own story. In 2020 our family came here from the city, lived here for eight weeks, and decided to stay. We invite you to try life in this town the same way, for anywhere from one to eight weeks.</p>
-      <div class="ls-days">
-        <h3>A day here might look like this</h3>
-        <dl>
-          <dt>Morning</dt><dd>A walk with the mountains in view.</dd>
-          <dt>Daytime</dt><dd>Work at a desk with Wi-Fi. Read a book.</dd>
-          <dt>Evening</dt><dd>Do some shopping and cook dinner in the kitchen. 8weeks Studio is on Fujimi's shopping street, close to a craft liquor shop, a coffee roaster, a bookshop and a record shop.</dd>
-          <dt>Days off</dt><dd>Take the train to the sake breweries of Suwa (8weeks Studio is a 3-minute walk from Fujimi Station). In winter, ski at Fujimi Panorama Resort (about 3 minutes by car from 8weeks Fujimi, about 5 from 8weeks Quriu).</dd>
-          <dt>Night</dt><dd>Light the wood stove at 8weeks Quriu, or play the grand piano at 8weeks Fujimi. At 8weeks Fujimi and 8weeks Quriu, there is room for a fire outdoors too.</dd>
-        </dl>
-      </div>
-      <p>Online orders arrive in a day, so even on a long stay, you will not find daily life inconvenient.</p>
-      <p data-claim="longstay-satisfaction">Our guests write that they “wished we stayed longer” and “felt right at home from the moment we arrived.” Each of the three homes is rented to one party only, with a kitchen, Wi-Fi and a desk for work. Nightly rates go down for stays of 7 nights or more and of 28 nights or more.</p>
-    </div>
-    <div class="ls-links">
-      <a class="lp-area-link" href="#spaces">See the three homes<span aria-hidden="true">↑</span></a>
-      <a class="lp-area-link" href="#faq">Questions about longer stays<span aria-hidden="true">↓</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Guest Voices ============ -->
-<section id="voices" style="background:var(--washi); padding:110px 24px;" data-screen-label="Guest Voices">
-  <div style="max-width:1200px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Guest Voices</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">Guests from around the world find their way to this small town.</p>
-    </div>
-    <div style="position:relative; margin-top:56px;">
-      <button id="voice-prev" aria-label="Previous review" class="voice-nav-btn" style="left:-14px;">‹</button>
-      <button id="voice-next" aria-label="Next review" class="voice-nav-btn" style="right:-14px;">›</button>
-      <div id="voice-track" class="lp-voice-track" style="display:flex; gap:22px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 4px 22px;">
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">NORSK · NORWAY</span>
-          </div>
-          <p class="voice-card-original">«Vi har aldri opplevd bedre verter enn Rei og Shunji. Vi spiste soba sammen, snakket om film og musikk.»</p>
-          <p class="voice-card-tr"><span class="tag">EN</span>"We've never met better hosts than Rei and Shunji. We shared soba together, and talked about film and music."</p>
-          <cite class="voice-card-cite">— Airbnb Guest · 8weeks Fujimi</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">ENGLISH · MALAYSIA</span>
-          </div>
-          <p class="voice-card-original">"Wished we stayed longer! Our favourite part are the musical instruments — a baby grand piano, 3 acoustic guitars, a drum pad and a djembe drum!"</p>
-          <cite class="voice-card-cite">— Airbnb Guest · 8weeks Fujimi</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">FRANÇAIS</span>
-          </div>
-          <p class="voice-card-original">« Un vrai paradis au milieu des Alpes japonaises&nbsp;! Un havre de paix avec des propriétaires absolument adorables&nbsp;! »</p>
-          <p class="voice-card-tr"><span class="tag">EN</span>"A true paradise in the middle of the Japanese Alps."</p>
-          <cite class="voice-card-cite">— Airbnb Guest · 8weeks Quriu</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">中文</span>
-          </div>
-          <p class="voice-card-original">「我们在这里度过了非常开心的四天，并一定会再次回到这里。房主用心布置的一切都很喜欢。」</p>
-          <p class="voice-card-tr"><span class="tag">EN</span>"We spent four wonderful days here and will definitely be back. We loved every detail the hosts thoughtfully prepared."</p>
-          <cite class="voice-card-cite">— Airbnb Guest · 8weeks Studio</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">한국어</span>
-          </div>
-          <p class="voice-card-original">「가족들끼리 조용하게 BBQ하고 쉴 수 있어서 너무 좋았습니다.」</p>
-          <p class="voice-card-tr"><span class="tag">EN</span>"It was wonderful to have a quiet family barbecue and simply relax together."</p>
-          <cite class="voice-card-cite">— Airbnb Guest · 8weeks Fujimi</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">DEUTSCH</span>
-          </div>
-          <p class="voice-card-original">„Beste Airbnb-Erfahrung in Japan. Wir haben uns sofort wie zuhause gefühlt."</p>
-          <p class="voice-card-tr"><span class="tag">EN</span>"Our best Airbnb experience in Japan. We felt right at home from the moment we arrived."</p>
-          <cite class="voice-card-cite">— Airbnb Guest · 8weeks Studio</cite>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Location teaser (links-only variant) ============ -->
-<section id="location" style="background:var(--white); padding:110px 24px;" data-screen-label="Location Teaser">
-  <div style="max-width:1080px; margin:0 auto; text-align:center;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Location</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">Fujimi, Nagano, Japan: 1000m elevation, about 2 hours from Tokyo. A highland base for exploring Shinshu.</p>
-    </div>
-    <div class="lp-rows">
-      <div class="lp-row">
-        <h3>From Tokyo</h3>
-        <p>About two hours, by car or by JR Chuo Line limited express to Fujimi Station.</p>
-      </div>
-      <div class="lp-row">
-        <h3>Without a car</h3>
-        <p>8weeks Studio is a 3-minute walk from JR Fujimi Station, on the town's shopping street.</p>
-      </div>
-      <div class="lp-row">
-        <h3>By car</h3>
-        <p>All three stays have free parking. Fujimi Panorama Resort is about 3 minutes from 8weeks Fujimi and about 5 minutes from 8weeks Quriu.</p>
-      </div>
-    </div>
-    <div style="margin-top:44px;">
-      <a class="lp-area-link" href="https://www.airbnb.com/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener">See the area guide (Airbnb guidebook)<span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Your Host ============ -->
-<section id="host" style="background:var(--washi); padding:110px 24px;" data-screen-label="Your Host">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Your Host</h2>
-    </div>
-    <div class="lp-host-grid" style="display:grid; grid-template-columns:1fr 1.35fr; gap:56px; align-items:start; margin-top:60px;">
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden; max-width:340px;">
-        <img src="assets/photos/host_rei.jpg" alt="Rei" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div>
-        <h3 style="font-family:var(--serif); font-weight:500; font-size:1.5rem; letter-spacing:0.14em; color:var(--navy); margin:0 0 4px;">Rei</h3>
-        <span style="font-size:0.75rem; letter-spacing:0.22em; color:var(--ink-soft); display:block; margin-bottom:26px;">HOST · 8WEEKS STAY</span>
-        <p style="font-size:0.9rem; line-height:2.25; color:var(--ink-soft); margin:0;">I moved to Fujimi-machi with my family in 2020. I've shaped these three spaces so that every guest can experience, just as we did, the richness of life at the foot of the Yatsugatake mountains. Feel free to ask me anything — about relocating to the area, or what's best to see and do each season.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section id="faq" style="background:var(--white); padding:110px 24px;" data-screen-label="FAQ">
-  <div style="max-width:880px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Frequently Asked Questions</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">Getting here, the three stays, longer stays, and how booking works</p>
-    </div>
+  <p class="pf-note" data-claim="direct-rate">Booking direct costs about 5% less than Airbnb.</p>
+  <div class="pf-more">
+    <details>
+      <summary>About booking</summary>
+      <ul>
+        <li>Bookings are by request: we check availability and reply by email within 48 hours.</li>
+        <li>Cancellation is free until 5 days before check-in (30 days for stays of 28 nights or more).</li>
+        <li>Payment is by credit card. Nothing is charged when you send a request.</li>
+        <li>“Book direct” opens our booking page on Beds24 (beds24.com), the booking system we use.</li>
+        <li>Long stays and relocation inquiries: <a href="mailto:8weeks.fujimi@gmail.com">8weeks.fujimi@gmail.com</a></li>
+      </ul>
+    </details>
+    <details id="faq">
+      <summary>Frequently asked questions</summary>
     <dl class="lp-faq">
       <dt>Where is 8weeks Stay?</dt>
       <dd>In Fujimi-machi (Fujimi town), Nagano Prefecture, Japan: a highland town at about 1,000&nbsp;m elevation at the foot of the Yatsugatake mountains, about two hours from Tokyo. This is Fujimi in Nagano, not the city of Fujimi in Saitama.</dd>
@@ -963,63 +754,11 @@
       <dt>Can I ask about moving to the area?</dt>
       <dd>Yes. Your host, Rei, is happy to answer questions about relocating to the area and what's best to see and do each season.</dd>
     </dl>
+    </details>
   </div>
-</section>
-
-<!-- ============ Booking ============ -->
-<section id="booking" style="background:var(--navy); color:var(--white); padding:110px 24px;" data-screen-label="Booking">
-  <div style="max-width:880px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--white);">Reservations</h2>
-      <p class="sh-sub" style="color:rgba(255,255,255,0.75);">Check availability and rates on each stay's booking page.</p>
-    </div>
-    <ul class="lp-assure">
-      <li data-claim="direct-rate">Booking on this site costs about 5% less than booking on Airbnb.</li>
-      <li>Bookings are by request: we check availability and reply by email within 48 hours.</li>
-      <li>As on Airbnb, cancellation is free until 5 days before check-in (30 days for stays of 28 nights or more).</li>
-      <li>Payment is by credit card. Nothing is charged when you send a request.</li>
-    </ul>
-    <div style="border-top:1px solid rgba(255,255,255,0.14); margin-top:40px;">
-
-      <div class="lp-book-row" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,0.14); flex-wrap:wrap;">
-        <div>
-          <h4 style="font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:0.1em; margin:0 0 2px;">8weeks Fujimi</h4>
-          <p style="font-size:0.76rem; color:rgba(255,255,255,0.68); letter-spacing:0.06em; margin:0;">A private forest retreat with a grand piano</p>
-        </div>
-        <div class="lp-book-actions">
-          <a class="ds-btn ds-btn-moon ds-btn-sm" href="https://beds24.com/booking2.php?propid=370159&amp;lang=en&amp;referer=lp-en-booking" data-book="direct" data-property="fujimi" data-pos="booking">Book direct</a>
-          <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="booking">Book on Airbnb</a>
-        </div>
-      </div>
-
-      <div class="lp-book-row" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,0.14); flex-wrap:wrap;">
-        <div>
-          <h4 style="font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:0.1em; margin:0 0 2px;">8weeks Quriu</h4>
-          <p style="font-size:0.76rem; color:rgba(255,255,255,0.68); letter-spacing:0.06em; margin:0;">A full floor over 100m² with mountain views</p>
-        </div>
-        <div class="lp-book-actions">
-          <a class="ds-btn ds-btn-moon ds-btn-sm" href="https://beds24.com/booking2.php?propid=370160&amp;lang=en&amp;referer=lp-en-booking" data-book="direct" data-property="quriu" data-pos="booking">Book direct</a>
-          <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="booking">Book on Airbnb</a>
-        </div>
-      </div>
-
-      <div class="lp-book-row" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,0.14); flex-wrap:wrap;">
-        <div>
-          <h4 style="font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:0.1em; margin:0 0 2px;">8weeks Studio</h4>
-          <p style="font-size:0.76rem; color:rgba(255,255,255,0.68); letter-spacing:0.06em; margin:0;">A renovated flat on the shopping street</p>
-        </div>
-        <div class="lp-book-actions">
-          <a class="ds-btn ds-btn-moon ds-btn-sm" href="https://beds24.com/booking2.php?propid=370161&amp;lang=en&amp;referer=lp-en-booking" data-book="direct" data-property="studio" data-pos="booking">Book direct</a>
-          <a class="lp-cta-sub" href="https://www.airbnb.com/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="booking">Book on Airbnb</a>
-        </div>
-      </div>
-
-    </div>
-    <p class="lp-book-note">“Book direct” opens our booking page on Beds24 (beds24.com), the booking system we use.</p>
-    <a href="mailto:8weeks.fujimi@gmail.com" class="lp-contact" style="display:block; border:1px solid rgba(255,255,255,0.25); padding:20px 24px; margin-top:32px;">
-      <strong style="display:block; font-size:0.88rem; letter-spacing:0.1em; font-weight:500;">Long stays & relocation-trial inquiries</strong>
-      <span style="font-size:0.78rem; color:rgba(255,255,255,0.7); letter-spacing:0.06em;">8weeks.fujimi@gmail.com — we also welcome long stays and workations</span>
-    </a>
+  <div class="pf-links">
+    <a href="https://www.airbnb.com/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener">Area guide</a>
+    <a href="archive.html">Archive</a>
   </div>
 </section>
 
@@ -1032,10 +771,9 @@
     <p style="font-size:0.8rem; letter-spacing:0.1em; color:rgba(255,255,255,0.75); margin-bottom:26px;">A quiet place to stay at the foot of the Yatsugatake mountains</p>
     <div class="lp-footer-links" style="display:flex; justify-content:center; gap:26px; flex-wrap:wrap; margin-bottom:30px;">
       <a href="#spaces" class="lp-footer-link">Spaces</a>
+      <a href="story-en.html" class="lp-footer-link">Story</a>
       <a href="gallery.html" class="lp-footer-link">Gallery</a>
-      <a href="#voices" class="lp-footer-link">Voices</a>
-      <a href="#location" class="lp-footer-link">Location</a>
-      <a href="#faq" class="lp-footer-link">FAQ</a>
+      <a href="https://www.airbnb.com/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener" class="lp-footer-link">Location</a>
       <a href="archive.html" class="lp-footer-link">Archive</a>
       <a href="#booking" class="lp-footer-link">Booking</a>
     </div>
