@@ -415,9 +415,6 @@
     .pf-stay:hover img { transform: scale(1.03); }
     .pf-stay h3 { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; letter-spacing: 0.14em; margin: 22px 0 6px; }
     .pf-stay span { font-size: 0.76rem; letter-spacing: 0.12em; color: var(--ink-soft); }
-    .pf-wide { position: relative; height: 70vh; min-height: 380px; overflow: hidden; }
-    .pf-wide img { width: 100%; height: 100%; object-fit: cover; }
-    .pf-wide a { position: absolute; left: 50%; bottom: 36px; transform: translateX(-50%); font-family: var(--serif); font-size: 0.9rem; letter-spacing: 0.2em; color: #fff; border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 4px; text-shadow: 0 1px 12px rgba(1,38,83,0.6); }
     .pf-title { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; letter-spacing: 0.2em; color: var(--navy); text-align: center; margin: 0 0 44px; }
     .pf-book { max-width: 640px; margin: 0 auto; border-top: 1px solid var(--line); }
     .pf-book-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
@@ -440,7 +437,6 @@
       .pf-sec { padding: 88px 20px; }
       .pf-stays { grid-template-columns: 1fr; gap: 56px; }
       .pf-stay figure { aspect-ratio: 4 / 3; }
-      .pf-wide { height: 52vh; }
     }
     .pf-read { font-family: var(--serif); font-size: 0.92rem; letter-spacing: 0.18em; color: var(--navy); border-bottom: 1px solid var(--navy); padding-bottom: 4px; }
     .pf-lead { font-family: var(--serif); text-align: center; font-size: 0.9rem; letter-spacing: 0.14em; color: var(--ink-soft); margin: 0 0 48px; }
@@ -452,6 +448,14 @@
     .st-head h1 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; letter-spacing: 0.24em; color: var(--navy); margin: 0; }
     .st-head p { font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 14px 0 0; }
     .st-end { text-align: center; margin-top: 64px; }
+    .pf-slow { position: relative; min-height: 78vh; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; color: #fff; padding: 96px 24px; }
+    .pf-slow > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .pf-slow::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(1,38,83,0.30) 0%, rgba(1,38,83,0.52) 100%); }
+    .pf-slow-body { position: relative; z-index: 2; max-width: 560px; font-family: var(--serif); text-shadow: 0 1px 16px rgba(1,38,83,0.55); }
+    .pf-slow-body h2 { font-weight: 500; font-size: 1.3rem; letter-spacing: 0.24em; margin: 0 0 32px; }
+    .pf-slow-body p { font-size: 1rem; line-height: 2.4; letter-spacing: 0.08em; margin: 0 0 1.6em; }
+    .pf-slow-body .pf-read { color: #fff; border-bottom-color: rgba(255,255,255,0.8); }
+    @media (max-width: 860px) { .pf-slow { min-height: 88svh; } }
   </style>
 </head>
 <body>
@@ -533,10 +537,15 @@
   </div>
 </section>
 
-<!-- ============ Wide photo ============ -->
-<div class="pf-wide" data-screen-label="Wide photo">
+<!-- ============ Slow stay ============ -->
+<section id="slowstay" class="pf-slow" data-screen-label="Slow stay">
   <img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu9.jpeg" alt="8weeks Quriu の外灯と、雪をかぶった八ヶ岳" style="object-position:62% 30%;" loading="lazy">
-</div>
+  <div class="pf-slow-body">
+    <h2>Slow stay</h2>
+    <p>人が多い観光地でもなく、ラグジュアリーでもないからゆっくりできる。自然の中で過ごすのであれば、ゆっくり過ごした方が、いろいろな表情を見ることができる。</p>
+    <p><a class="pf-read" href="slow-stay.html">Slow stay について</a></p>
+  </div>
+</section>
 
 <!-- ============ Booking ============ -->
 <section id="booking" class="pf-sec" style="background:var(--white);" data-screen-label="Booking">
@@ -611,15 +620,6 @@
     <a href="fujimimachi-hotel.html">富士見町に泊まる</a>
     <a href="panorama-resort.html">富士見パノラマリゾートの近くに泊まる</a>
     <a href="https://www.airbnb.jp/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener">周辺のガイド</a>
-  </div>
-</section>
-
-<!-- ============ Slow stay ============ -->
-<section id="slowstay" class="pf-sec" data-screen-label="Slow stay">
-  <div class="pf-word">
-    <h2 class="pf-title">Slow stay</h2>
-    <p>人が多い観光地でもなく、ラグジュアリーでもないからゆっくりできる。自然の中で過ごすのであれば、ゆっくり過ごした方が、いろいろな表情を見ることができる。</p>
-    <p><a class="pf-read" href="slow-stay.html">Slow stay について</a></p>
   </div>
 </section>
 
