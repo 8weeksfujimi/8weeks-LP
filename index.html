@@ -402,6 +402,56 @@
     .sp-mini .sp-note { margin: 10px 0 0; font-size: 0.72rem; line-height: 1.8; color: var(--ink-soft); }
     .sp-mini .sp-hint { margin: 12px 0 0; padding: 10px 12px; background: var(--moon-tint); color: var(--navy); font-size: 0.78rem; line-height: 1.8; }
     .sp-mini .sp-more { display: inline-block; margin-top: 12px; font-size: 0.8rem; color: var(--navy); border-bottom: 1px solid var(--line); }
+
+    /* ---- 写真を主役にしたトップ ---- */
+    .pf-sec { padding: 120px 24px; background: var(--washi); }
+    .pf-word { max-width: 560px; margin: 0 auto; text-align: center; font-family: var(--serif); color: var(--ink); }
+    .pf-word p { font-size: 1rem; line-height: 2.5; letter-spacing: 0.08em; margin: 0 0 1.8em; }
+    .pf-word .pf-small { font-size: 0.86rem; color: var(--ink-soft); margin: 0; }
+    .pf-stays { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .pf-stay { display: block; color: var(--navy); text-align: center; }
+    .pf-stay figure { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--line); }
+    .pf-stay img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s ease; }
+    .pf-stay:hover img { transform: scale(1.03); }
+    .pf-stay h3 { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; letter-spacing: 0.14em; margin: 22px 0 6px; }
+    .pf-stay span { font-size: 0.76rem; letter-spacing: 0.12em; color: var(--ink-soft); }
+    .pf-wide { position: relative; height: 70vh; min-height: 380px; overflow: hidden; }
+    .pf-wide img { width: 100%; height: 100%; object-fit: cover; }
+    .pf-wide a { position: absolute; left: 50%; bottom: 36px; transform: translateX(-50%); font-family: var(--serif); font-size: 0.9rem; letter-spacing: 0.2em; color: #fff; border-bottom: 1px solid rgba(255,255,255,0.7); padding-bottom: 4px; text-shadow: 0 1px 12px rgba(1,38,83,0.6); }
+    .pf-title { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; letter-spacing: 0.2em; color: var(--navy); text-align: center; margin: 0 0 44px; }
+    .pf-book { max-width: 640px; margin: 0 auto; border-top: 1px solid var(--line); }
+    .pf-book-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+    .pf-book-row h4 { font-family: var(--serif); font-weight: 500; font-size: 1rem; letter-spacing: 0.12em; color: var(--navy); margin: 0; }
+    .pf-book-row .lp-book-actions { display: flex; align-items: center; gap: 18px; }
+    .pf-book-row .lp-cta-sub { color: var(--ink-soft); font-size: 0.8rem; border-bottom: 1px solid var(--line); }
+    .pf-note { max-width: 640px; margin: 22px auto 0; font-size: 0.8rem; line-height: 2; color: var(--ink-soft); text-align: center; }
+    .pf-more { max-width: 640px; margin: 36px auto 0; }
+    .pf-more details { border-top: 1px solid var(--line); }
+    .pf-more details:last-child { border-bottom: 1px solid var(--line); }
+    .pf-more summary { cursor: pointer; list-style: none; padding: 18px 0; font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.12em; color: var(--navy); display: flex; justify-content: space-between; }
+    .pf-more summary::-webkit-details-marker { display: none; }
+    .pf-more summary::after { content: '+'; color: var(--ink-soft); }
+    .pf-more details[open] summary::after { content: '−'; }
+    .pf-more ul { margin: 0 0 20px; padding-left: 1.2em; font-size: 0.86rem; line-height: 2.1; color: var(--ink); }
+    .pf-more .ls-faq { margin: 0 0 24px; }
+    .pf-links { display: flex; justify-content: center; gap: 14px 28px; flex-wrap: wrap; margin-top: 56px; }
+    .pf-links a { font-size: 0.8rem; letter-spacing: 0.1em; color: var(--ink-soft); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+    @media (max-width: 860px) {
+      .pf-sec { padding: 88px 20px; }
+      .pf-stays { grid-template-columns: 1fr; gap: 56px; }
+      .pf-stay figure { aspect-ratio: 4 / 3; }
+      .pf-wide { height: 52vh; }
+    }
+    .pf-read { font-family: var(--serif); font-size: 0.92rem; letter-spacing: 0.18em; color: var(--navy); border-bottom: 1px solid var(--navy); padding-bottom: 4px; }
+    .pf-lead { font-family: var(--serif); text-align: center; font-size: 0.9rem; letter-spacing: 0.14em; color: var(--ink-soft); margin: 0 0 48px; }
+    .st-wrap { max-width: 620px; margin: 0 auto; }
+    .st-wrap p { font-family: var(--serif); font-size: 1rem; line-height: 2.5; letter-spacing: 0.06em; color: var(--ink); margin: 0 0 1.6em; }
+    .st-photo { margin: 72px 0; }
+    .st-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+    .st-head { padding: 160px 24px 40px; text-align: center; background: var(--washi); }
+    .st-head h1 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; letter-spacing: 0.24em; color: var(--navy); margin: 0; }
+    .st-head p { font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 14px 0 0; }
+    .st-end { text-align: center; margin-top: 64px; }
   </style>
 </head>
 <body>
@@ -414,9 +464,8 @@
   <nav class="lp-nav" style="display:flex; align-items:center; gap:28px;">
     <span class="lp-nav-main" id="lp-menu">
       <a href="#spaces" class="lp-nav-link">Spaces</a>
+      <a href="story.html" class="lp-nav-link">Story</a>
       <a href="gallery.html" class="lp-nav-link">Gallery</a>
-      <a href="#voices" class="lp-nav-link">Voices</a>
-      <a href="https://www.airbnb.jp/s/guidebooks?refinement_paths[]=/guidebooks/4547042" class="lp-nav-link">Location</a>
       <a href="archive.html" class="lp-nav-link">Archive</a>
       <a href="#booking" class="lp-nav-link">Booking</a>
     </span>
@@ -445,346 +494,94 @@
     </div>
     <h1 style="font-family:var(--serif); font-weight:500; font-size:clamp(2.2rem, 5.4vw, 3.8rem); letter-spacing:0.14em; line-height:1.5; text-shadow:0 2px 30px rgba(1,38,83,0.6); margin:0;">8weeks Stay</h1>
     <p style="margin-top:20px; font-size:clamp(0.9rem, 1.7vw, 1.08rem); letter-spacing:0.22em; color:rgba(255,255,255,0.9);">八ヶ岳山麓の静かな滞在空間</p>
-    <p style="margin-top:12px; font-size:0.72rem; letter-spacing:0.3em; text-transform:uppercase; color:rgba(255,255,255,0.65);">1000m Elevation · Yatsugatake Mountains</p>
   </div>
-  <div style="position:absolute; bottom:110px; left:50%; transform:translateX(-50%); z-index:3; display:flex; gap:12px;">
+  <div style="position:absolute; bottom:40px; left:50%; transform:translateX(-50%); z-index:3; display:flex; gap:12px;">
     <button class="hero-dot" data-idx="0" aria-label="slide 1" style="width:9px; height:9px; border-radius:50%; cursor:pointer; border:none; padding:0; background:var(--moon); transform:scale(1.25); transition:background 0.3s, transform 0.3s;"></button>
     <button class="hero-dot" data-idx="1" aria-label="slide 2" style="width:9px; height:9px; border-radius:50%; cursor:pointer; border:none; padding:0; background:rgba(255,255,255,0.45); transition:background 0.3s, transform 0.3s;"></button>
     <button class="hero-dot" data-idx="2" aria-label="slide 3" style="width:9px; height:9px; border-radius:50%; cursor:pointer; border:none; padding:0; background:rgba(255,255,255,0.45); transition:background 0.3s, transform 0.3s;"></button>
   </div>
-  <div class="lp-scroll-hint" style="position:absolute; bottom:34px; left:50%; transform:translateX(-50%); z-index:2; color:rgba(255,255,255,0.75); font-size:0.68rem; letter-spacing:0.3em; text-align:center;">SCROLL</div>
 </section>
 
-<!-- ============ Trust bar ============ -->
-<div style="background:var(--navy); border-top:1px solid rgba(255,255,255,0.12); color:rgba(255,255,255,0.9); padding:16px 24px;">
-  <div style="max-width:1080px; margin:0 auto; display:flex; justify-content:center; gap:12px clamp(24px, 6vw, 72px); font-size:0.82rem; letter-spacing:0.1em; flex-wrap:wrap;">
-    <div><a href="#booking" class="lp-trust-link" data-claim="direct-rate">公式サイトからのご予約が約5%お得</a></div>
+<!-- ============ About us ============ -->
+<section id="about" class="pf-sec" data-screen-label="About us">
+  <div class="pf-word">
+    <h2 class="pf-title">私たちについて</h2>
+    <p>2020年に都市部から当時1歳の娘と移住した私たちは、富士見町に魅了され、8週間で移住を決断しました。</p>
+    <p>富士見町は、山に囲まれた、標高約1,000mの高原の町です。人気の観光地ではありません。そうじゃないから、いいのかもしれません。だからこそ私たちはここに住もうと思えたのかもしれません。</p>
+    <p><a class="pf-read" href="story.html">Story を読む</a></p>
   </div>
+</section>
+
+<!-- ============ Stays ============ -->
+<section id="spaces" class="pf-sec" style="padding-top:0;" data-screen-label="Stays">
+  <p class="pf-lead">3つの貸切の家に、1週間から8週間。</p>
+  <div class="pf-stays">
+    <a class="pf-stay" href="stays/fujimi.html">
+      <figure><img src="assets/photos/fujimi_living.jpg" alt="グランドピアノと丸いテーブルのある 8weeks Fujimi の居間" style="object-position:center 62%;" loading="lazy"></figure>
+      <h3>8weeks Fujimi</h3>
+      <span>森の中の家・5名まで</span>
+    </a>
+    <a class="pf-stay" href="stays/quriu.html">
+      <figure><img src="assets/photos/quriu_snow_exterior.jpeg" alt="雪の夕暮れの 8weeks Quriu" loading="lazy"></figure>
+      <h3>8weeks Quriu</h3>
+      <span>山の見えるフロア・6名まで</span>
+    </a>
+    <a class="pf-stay" href="stays/studio.html">
+      <figure><img src="assets/photos/studio_interior.jpeg" alt="8weeks Studio の室内" loading="lazy"></figure>
+      <h3>8weeks Studio</h3>
+      <span>駅前の商店街・4名まで</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ Wide photo ============ -->
+<div class="pf-wide" data-screen-label="Wide photo">
+  <img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2243.jpg" alt="森の中に建つ 8weeks Fujimi" loading="lazy">
+  <a href="gallery.html">写真を見る</a>
 </div>
 
-<!-- ============ Philosophy ============ -->
-<section style="background:var(--navy); color:rgba(255,255,255,0.92); padding:110px 24px;" data-screen-label="Philosophy">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--white); margin-bottom:0;">この場所で暮らすまでの8週間</h2>
-    </div>
-    <div style="display:flex; align-items:center; justify-content:center; gap:22px; margin:42px 0 48px;" aria-hidden="true">
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFF100" stroke-width="1.2" opacity="0.5"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M15 2a10 10 0 1 0 0 20 12.2 12.2 0 0 1 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="#FFF100"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M9 2a10 10 0 1 1 0 20 12.2 12.2 0 0 0 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFF100" stroke-width="1.2" opacity="0.5"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M15 2a10 10 0 1 0 0 20 12.2 12.2 0 0 1 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="#FFF100"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><path d="M9 2a10 10 0 1 1 0 20 12.2 12.2 0 0 0 0-20z" fill="#FFF100" opacity="0.7"/></svg>
-      <svg viewBox="0 0 24 24" width="36" height="36"><circle cx="12" cy="12" r="10" fill="none" stroke="#FFF100" stroke-width="1.2" opacity="0.5"/></svg>
-    </div>
-    <div style="max-width:640px; margin:0 auto; text-align:center; font-size:0.98rem; line-height:2.4;">
-      <p>2020年に都市部から当時1歳の娘と移住した私たちは、富士見町に魅了され、8週間で移住を決断しました。お客様にも「ここにいたい」と思えるような時間を過ごして頂きたいという願いから&quot;8weeks&quot;と名付けました。</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Three Spaces ============ -->
-<section id="spaces" style="background:var(--white); padding:110px 24px;" data-screen-label="Three Spaces">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Three Spaces</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">それぞれ異なる個性を持つ3つの空間をご用意しています</p>
-    </div>
-    <div style="display:flex; flex-direction:column; gap:90px; margin-top:70px;">
-
-      <div class="lp-space" style="display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
-        <div style="position:relative; overflow:hidden; aspect-ratio:4 / 3; order:0;">
-          <a href="stays/fujimi.html" style="display:block; width:100%; height:100%;" aria-label="8weeks Fujimi の頁へ"><img src="assets/photos/fujimi_living.jpg" alt="8weeks Fujimi" class="lp-space-img" style="width:100%; height:100%; object-fit:cover; transition:transform 1.4s ease;"></a>
-        </div>
-        <div>
-          <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">01</span>
-          <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;"><a href="stays/fujimi.html" style="color:inherit;">8weeks Fujimi</a></h3>
-          <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            2寝室・定員5名
-          </p>
-          <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:26px;">グランドピアノのある森の中の一棟貸切別荘</p>
-          <p style="margin:-12px 0 26px;"><a class="lp-thumbs-more" href="stays/fujimi.html" style="margin-top:0;">この家の頁を見る →</a></p>
-          <div class="lp-photos">
-            <div class="lp-thumbs">
-              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2243.jpg" alt="森の中に建つ 8weeks Fujimi の外観" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2457.jpg" alt="テーブルにワインとノート" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2464.jpg" alt="木のトレーに並ぶ器とポット" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Fujimi"><img src="assets/images/gallery/optimized/Fujimi%20Photos/DSCF2496.jpg" alt="かごに入った絵本" loading="lazy"></a>
-            </div>
-            <a class="lp-thumbs-more" href="gallery.html#Fujimi">写真をすべて見る（41枚）→</a>
-          </div>
-          <div class="lp-cta">
-            <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370159&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="fujimi" data-pos="spaces">公式サイトで予約する</a>
-            <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="spaces">Airbnb で予約する</a>
-            <p class="lp-cta-note" data-claim="direct-rate">公式サイトからのご予約は、Airbnb より約5%お得です</p>
-            <details class="sp sp-mini" data-sp-prop="370159" data-sp-frames="2,7,28" data-sp-referer="lp-ja-spaces-plan">
-              <summary>空きと料金を見る</summary>
-              <div class="sp-form">
-                <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
-                <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
-              </div>
-              <div class="sp-out" aria-live="polite"></div>
-              <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
-            </details>
-          </div>
-        </div>
-      </div>
-
-      <div class="lp-space" style="display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
-        <div style="position:relative; overflow:hidden; aspect-ratio:4 / 3; order:2;">
-          <a href="stays/quriu.html" style="display:block; width:100%; height:100%;" aria-label="8weeks Quriu の頁へ"><img src="assets/photos/quriu_snow_exterior.jpeg" alt="雪の夕暮れの 8weeks Quriu。窓に明かりがともる外観" width="800" height="533" loading="lazy" class="lp-space-img" style="width:100%; height:100%; object-fit:cover; transition:transform 1.4s ease;"></a>
-        </div>
-        <div>
-          <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">02</span>
-          <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;"><a href="stays/quriu.html" style="color:inherit;">8weeks Quriu</a></h3>
-          <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            2寝室・定員6名
-          </p>
-          <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:26px;">複数世帯で楽しめる100m²超のフロア貸切、マウンテンビュー</p>
-          <p style="margin:-12px 0 26px;"><a class="lp-thumbs-more" href="stays/quriu.html" style="margin-top:0;">この家の頁を見る →</a></p>
-          <div class="lp-photos">
-            <div class="lp-thumbs">
-              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu1.jpeg" alt="薪ストーブのあるダイニング" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu11.jpeg" alt="窓の外に雪の景色が広がるサンルーム" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu8.jpeg" alt="冬の朝、八ヶ岳と町を見下ろす眺め" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Quriu"><img src="assets/images/gallery/optimized/Quriu%20Photo/202403_Quriu7.jpeg" alt="楽譜をのせたピアノ" loading="lazy"></a>
-            </div>
-            <a class="lp-thumbs-more" href="gallery.html#Quriu">写真をすべて見る（33枚）→</a>
-          </div>
-          <div class="lp-cta">
-            <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370160&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="quriu" data-pos="spaces">公式サイトで予約する</a>
-            <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="spaces">Airbnb で予約する</a>
-            <p class="lp-cta-note" data-claim="direct-rate">公式サイトからのご予約は、Airbnb より約5%お得です</p>
-            <details class="sp sp-mini" data-sp-prop="370160" data-sp-frames="2,7,28" data-sp-referer="lp-ja-spaces-plan">
-              <summary>空きと料金を見る</summary>
-              <div class="sp-form">
-                <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
-                <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
-              </div>
-              <div class="sp-out" aria-live="polite"></div>
-              <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
-            </details>
-          </div>
-        </div>
-      </div>
-
-      <div class="lp-space" style="display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
-        <div style="position:relative; overflow:hidden; aspect-ratio:4 / 3; order:0;">
-          <a href="stays/studio.html" style="display:block; width:100%; height:100%;" aria-label="8weeks Studio の頁へ"><img src="assets/photos/studio_interior.jpeg" alt="8weeks Studio のリビング。木の壁と、奥にキッチンとダイニング" width="800" height="533" loading="lazy" class="lp-space-img" style="width:100%; height:100%; object-fit:cover; transition:transform 1.4s ease;"></a>
-        </div>
-        <div>
-          <span style="font-family:var(--serif); font-size:0.78rem; letter-spacing:0.3em; color:var(--ink-soft); display:block; margin-bottom:14px;">03</span>
-          <h3 style="font-family:var(--serif); font-weight:500; font-size:1.55rem; letter-spacing:0.1em; color:var(--navy); margin:0 0 10px;"><a href="stays/studio.html" style="color:inherit;">8weeks Studio</a></h3>
-          <p style="font-size:0.82rem; color:var(--navy); margin-bottom:16px;">
-            2寝室・定員4名
-          </p>
-          <p style="font-size:0.92rem; line-height:2.15; color:var(--ink-soft); margin-bottom:26px;">富士見商店街のリノベーションフラット、車がなくても</p>
-          <p style="margin:-12px 0 26px;"><a class="lp-thumbs-more" href="stays/studio.html" style="margin-top:0;">この家の頁を見る →</a></p>
-          <div class="lp-photos">
-            <div class="lp-thumbs">
-              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9166.jpeg" alt="古い箪笥のある廊下" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9228.jpeg" alt="白いタイルのキッチン" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9193.jpeg" alt="うさぎの版画と小物" loading="lazy"></a>
-              <a class="lp-thumb" href="gallery.html#Studio"><img src="assets/images/gallery/optimized/Studio%20Photos/DSCF9188.jpeg" alt="ブリキのバケツに咲く花" loading="lazy"></a>
-            </div>
-            <a class="lp-thumbs-more" href="gallery.html#Studio">写真をすべて見る（35枚）→</a>
-          </div>
-          <div class="lp-cta">
-            <a class="ds-btn ds-btn-primary" href="https://beds24.com/booking2.php?propid=370161&amp;lang=ja&amp;referer=lp-ja-spaces" data-book="direct" data-property="studio" data-pos="spaces">公式サイトで予約する</a>
-            <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="spaces">Airbnb で予約する</a>
-            <p class="lp-cta-note" data-claim="direct-rate">公式サイトからのご予約は、Airbnb より約5%お得です</p>
-            <details class="sp sp-mini" data-sp-prop="370161" data-sp-frames="1,7,28" data-sp-referer="lp-ja-spaces-plan">
-              <summary>空きと料金を見る</summary>
-              <div class="sp-form">
-                <label><span lang="en">CHECK-IN</span><input class="sp-date" type="date"></label>
-                <label><span lang="en">GUESTS</span><select class="sp-adults"><option value="2" selected>2名</option></select></label>
-              </div>
-              <div class="sp-out" aria-live="polite"></div>
-              <a class="sp-more" href="booking.html#plan">8週間までの合計と、予約の流れ →</a>
-            </details>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- ============ Gallery ============ -->
-<section id="gallery" style="background:var(--white); padding:110px 24px;" data-screen-label="Gallery">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Property Gallery</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">八ヶ岳山麓の静寂な空間で過ごす特別な時間</p>
-    </div>
-    <div class="lp-gallery-grid" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:48px;">
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/fujimi_living.jpg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/quriu_view.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/studio_bedroom.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden;">
-        <img src="assets/photos/quriu_exterior.jpeg" alt="" style="width:100%; height:100%; object-fit:cover;">
+<!-- ============ Booking ============ -->
+<section id="booking" class="pf-sec" style="background:var(--white);" data-screen-label="Booking">
+  <h2 class="pf-title">ご予約</h2>
+  <div class="pf-book">
+    <div class="pf-book-row">
+      <h4>8weeks Fujimi</h4>
+      <div class="lp-book-actions">
+        <a class="ds-btn ds-btn-primary ds-btn-sm" href="https://beds24.com/booking2.php?propid=370159&amp;lang=ja&amp;referer=lp-ja-booking" data-book="direct" data-property="fujimi" data-pos="booking">公式サイトで予約</a>
+        <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="booking">Airbnb</a>
       </div>
     </div>
-    <div style="display:flex; justify-content:center; margin-top:34px;">
-      <a href="gallery.html"><button type="button" class="ds-btn ds-btn-outline">さらに写真を見る</button></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Long stay ============ -->
-<section id="longstay" style="background:var(--washi); padding:110px 24px; border-bottom:1px solid var(--line);" data-screen-label="Long Stay">
-  <div style="max-width:720px; margin:0 auto;">
-    <div style="text-align:center; margin-bottom:48px;">
-      <h2 class="sh-title" style="color:var(--navy);"><span class="ls-nb">普段の生活が、</span><span class="ls-nb">本当の豊かさ</span><span class="ls-nb">なのかもしれない</span></h2>
-      <p class="sh-sub" style="color:var(--ink-soft);"><span class="ls-nb">山に囲まれた高原の町、</span><span class="ls-nb">長野県富士見町の3つの貸切の家に、</span><span class="ls-nb">1週間から8週間。</span></p>
-    </div>
-    <div class="ls-body">
-      <p>富士見町は、山に囲まれた、標高約1,000mの高原の町です。人気の観光地ではありません。そうじゃないから、いいのかもしれません。だからこそ私たちはここに住もうと思えたのかもしれません。朝の散歩、昼の仕事や読書、夕方の買い物と、普段どおりの毎日がそのまま続きます。この町で普段の生活をすること。それが本当の豊かさなのかもしれないと、私たちは考えます。</p>
-      <p>8weeks という名前は、私たち家族が2020年に都市からこの町へ来て、8週間暮らしてみて移住を決めたことから付けました。同じように、1週間から8週間、この町の暮らしを試してみてください。</p>
-      <div class="ls-days">
-        <h3>たとえば、こんな毎日</h3>
-        <dl>
-          <dt>朝</dt><dd>山を眺めながら、歩く。</dd>
-          <dt>昼</dt><dd>Wi-Fi のある机で、仕事をする。本を読む。</dd>
-          <dt>夕方</dt><dd>買い物をして、キッチンで夕食をつくる。Studio は富士見商店街の中にあり、クラフト酒屋、焙煎所、本屋、レコード屋が近くにあります。</dd>
-          <dt>休みの日</dt><dd>電車で、諏訪の酒蔵をめぐる（Studio は富士見駅から歩いて3分）。冬は、富士見パノラマリゾートでスキー（Fujimi から車で約3分、Quriu から約5分）。</dd>
-          <dt>夜</dt><dd>Quriu では、薪ストーブに火を入れて。Fujimi では、グランドピアノを。Fujimi と Quriu では、焚き火も。</dd>
-        </dl>
+    <div class="pf-book-row">
+      <h4>8weeks Quriu</h4>
+      <div class="lp-book-actions">
+        <a class="ds-btn ds-btn-primary ds-btn-sm" href="https://beds24.com/booking2.php?propid=370160&amp;lang=ja&amp;referer=lp-ja-booking" data-book="direct" data-property="quriu" data-pos="booking">公式サイトで予約</a>
+        <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="booking">Airbnb</a>
       </div>
-      <p>ネット通販は1日で届くので、長く滞在しても、暮らしに不便はありません。</p>
-      <p data-claim="longstay-satisfaction">泊まった方からは「もっと長くいたかった」「すぐに我が家のようにくつろげました」という声をいただいています。3つの家はどれも一組だけの貸切で、キッチン、Wi-Fi、仕事ができる机があります。7泊以上と28泊以上で、1泊あたりの料金が下がります。</p>
     </div>
-    <div class="ls-links">
-      <a class="lp-area-link" href="#spaces">3つの家を見る<span aria-hidden="true">↑</span></a>
-      <a class="lp-area-link" href="booking.html#plan"><span><span class="ls-nb">1週間から8週間までの</span><span class="ls-nb">合計を見る</span></span><span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Guest Voices ============ -->
-<section id="voices" style="background:var(--washi); padding:110px 24px;" data-screen-label="Guest Voices">
-  <div style="max-width:1200px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">ゲストの声</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">世界中のゲストが、この小さな町を訪れています。</p>
-    </div>
-    <div style="position:relative; margin-top:56px;">
-      <button id="voice-prev" aria-label="前のレビュー" class="voice-nav-btn" style="left:-14px;">‹</button>
-      <button id="voice-next" aria-label="次のレビュー" class="voice-nav-btn" style="right:-14px;">›</button>
-      <div id="voice-track" class="lp-voice-track" style="display:flex; gap:22px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 4px 22px;">
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">NORSK · ノルウェー</span>
-          </div>
-          <p class="voice-card-original">«Vi har aldri opplevd bedre verter enn Rei og Shunji. Vi spiste soba sammen, snakket om film og musikk.»</p>
-          <p class="voice-card-tr"><span class="tag">JA</span>「これ以上のホストに出会ったことがありません。一緒に蕎麦を食べ、映画や音楽について語り合いました。」</p>
-          <cite class="voice-card-cite">— Airbnb ゲスト · 8weeks Fujimi</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">ENGLISH · マレーシア</span>
-          </div>
-          <p class="voice-card-original">"Wished we stayed longer! Our favourite part are the musical instruments — a baby grand piano, 3 acoustic guitars, a drum pad and a djembe drum!"</p>
-          <p class="voice-card-tr"><span class="tag">JA</span>「もっと長くいたかった！お気に入りは楽器たち — グランドピアノ、ギター3本、そしてジャンベまで。」</p>
-          <cite class="voice-card-cite">— Airbnb ゲスト · 8weeks Fujimi</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">FRANÇAIS</span>
-          </div>
-          <p class="voice-card-original">« Un vrai paradis au milieu des Alpes japonaises&nbsp;! Un havre de paix avec des propriétaires absolument adorables&nbsp;! »</p>
-          <p class="voice-card-tr"><span class="tag">JA</span>「日本アルプスの真ん中の、まさに楽園。我が家のようにくつろげました。」</p>
-          <p class="voice-card-tr"><span class="tag">EN</span>"A true paradise in the middle of the Japanese Alps."</p>
-          <cite class="voice-card-cite">— Airbnb ゲスト · 8weeks Quriu</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">中文</span>
-          </div>
-          <p class="voice-card-original">「我们在这里度过了非常开心的四天，并一定会再次回到这里。房主用心布置的一切都很喜欢。」</p>
-          <p class="voice-card-tr"><span class="tag">JA</span>「とても楽しい4日間を過ごしました。必ずまた戻ってきます。」</p>
-          <cite class="voice-card-cite">— Airbnb ゲスト · 8weeks Studio</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">한국어</span>
-          </div>
-          <p class="voice-card-original">「가족들끼리 조용하게 BBQ하고 쉴 수 있어서 너무 좋았습니다.」</p>
-          <p class="voice-card-tr"><span class="tag">JA</span>「家族で静かにBBQをして休めて、とても良かったです。」</p>
-          <cite class="voice-card-cite">— Airbnb ゲスト · 8weeks Fujimi</cite>
-        </div>
-
-        <div class="voice-card">
-          <div class="voice-card-top">
-            <span class="ds-badge ds-badge-lang">DEUTSCH</span>
-          </div>
-          <p class="voice-card-original">„Beste Airbnb-Erfahrung in Japan. Wir haben uns sofort wie zuhause gefühlt."</p>
-          <p class="voice-card-tr"><span class="tag">JA</span>「日本でのベストAirbnb体験。すぐに我が家のようにくつろげました。」</p>
-          <cite class="voice-card-cite">— Airbnb ゲスト · 8weeks Studio</cite>
-        </div>
-
+    <div class="pf-book-row">
+      <h4>8weeks Studio</h4>
+      <div class="lp-book-actions">
+        <a class="ds-btn ds-btn-primary ds-btn-sm" href="https://beds24.com/booking2.php?propid=370161&amp;lang=ja&amp;referer=lp-ja-booking" data-book="direct" data-property="studio" data-pos="booking">公式サイトで予約</a>
+        <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="booking">Airbnb</a>
       </div>
     </div>
   </div>
-</section>
-
-<!-- ============ Location teaser (links-only variant) ============ -->
-<section id="location" style="background:var(--white); padding:110px 24px;" data-screen-label="Location Teaser">
-  <div style="max-width:1080px; margin:0 auto; text-align:center;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Location</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);">標高1000m・都心から約2時間。高原の拠点から、信州を旅する。</p>
-    </div>
-    <div style="margin-top:48px; display:flex; flex-direction:column; align-items:center; gap:26px;">
-      <a class="lp-area-link" href="https://www.airbnb.jp/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener">周辺エリアガイドを見る（Airbnbガイドブック）<span aria-hidden="true">↗</span></a>
-      <a class="lp-area-link" href="fujimimachi-hotel.html"><span><span style="display:inline-block;">富士見町に泊まる</span><span style="display:inline-block;">（駅からの行き方）</span></span><span aria-hidden="true">→</span></a>
-      <a class="lp-area-link" href="panorama-resort.html"><span><span style="display:inline-block;">富士見パノラマリゾートの</span><span style="display:inline-block;">近くに泊まる</span></span><span aria-hidden="true">→</span></a>
-      <a class="lp-area-link" href="https://www.fujimipanorama.com/" target="_blank" rel="noopener"><span><span style="display:inline-block;">富士見パノラマリゾート</span><span style="display:inline-block;">（公式サイト）</span></span><span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ Your Host ============ -->
-<section id="host" style="background:var(--washi); padding:110px 24px;" data-screen-label="Your Host">
-  <div style="max-width:1080px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">Your Host</h2>
-    </div>
-    <div class="lp-host-grid" style="display:grid; grid-template-columns:1fr 1.35fr; gap:56px; align-items:start; margin-top:60px;">
-      <div style="position:relative; aspect-ratio:3 / 4; overflow:hidden; max-width:340px;">
-        <img src="assets/photos/host_rei.jpg" alt="Rei" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div>
-        <h3 style="font-family:var(--serif); font-weight:500; font-size:1.5rem; letter-spacing:0.14em; color:var(--navy); margin:0 0 4px;">Rei</h3>
-        <span style="font-size:0.75rem; letter-spacing:0.22em; color:var(--ink-soft); display:block; margin-bottom:26px;">HOST · 8WEEKS STAY</span>
-        <p style="font-size:0.9rem; line-height:2.25; color:var(--ink-soft); margin:0;">2020年に家族で富士見町へ移住。八ヶ岳の麓での暮らしの豊かさを、訪れる方にもそのまま感じていただけるよう、三つの空間を整えています。移住のこと、季節ごとの町のおすすめも、どうぞ気軽に。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section id="faq" style="background:var(--white); padding:110px 24px;" data-screen-label="FAQ">
-  <div style="max-width:760px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--navy);">よくある質問</h2>
-      <p class="sh-sub" style="color:var(--ink-soft);"><span class="ls-nb">しばらく暮らすように泊まる方から、</span><span class="ls-nb">よくいただく質問</span></p>
-    </div>
-    <dl class="ls-faq">
+  <p class="pf-note" data-claim="direct-rate">公式サイトからのご予約は、Airbnb より約5%お得です。</p>
+  <div class="pf-more">
+    <details>
+      <summary>ご予約について</summary>
+      <ul>
+        <li>ご予約はリクエスト制です。空き状況を確認のうえ、48時間以内にメールでお返事します。</li>
+        <li>チェックインの5日前までキャンセル無料です（28泊以上は30日前まで）。</li>
+        <li>お支払いはクレジットカードです。リクエストの時点では、お支払いは発生しません。</li>
+        <li>「公式サイトで予約」を押すと、予約システム Beds24（beds24.com）の予約ページに移動します。</li>
+        <li><a href="booking.html#plan">1週間から8週間までの合計を見る</a></li>
+        <li>長期滞在・移住のご相談: <a href="mailto:8weeks.fujimi@gmail.com">8weeks.fujimi@gmail.com</a></li>
+      </ul>
+    </details>
+    <details id="faq">
+      <summary>よくある質問</summary>
+      <dl class="ls-faq">
       <dt>どのくらいの期間、泊まれますか？</dt>
       <dd>日数は自由に選べます。<a href="booking.html#plan">ご予約の案内</a>で、家と着く日と人数を選ぶと、1週間から8週間までの合計を見比べられます。</dd>
       <dt>長く泊まると安くなりますか？</dt>
@@ -810,63 +607,13 @@
       <dt>キャンセルはできますか？</dt>
       <dd>チェックインの5日前までは、無料でキャンセルできます（28泊以上は30日前まで）。</dd>
     </dl>
+    </details>
   </div>
-</section>
-
-<!-- ============ Booking ============ -->
-<section id="booking" style="background:var(--navy); color:var(--white); padding:110px 24px;" data-screen-label="Booking">
-  <div style="max-width:880px; margin:0 auto;">
-    <div style="text-align:center;">
-      <h2 class="sh-title" style="color:var(--white);">ご予約</h2>
-      <p class="sh-sub" style="color:rgba(255,255,255,0.75);">空室と料金は、各宿の予約ページでご確認いただけます。</p>
-    </div>
-    <ul class="lp-assure">
-      <li data-claim="direct-rate">公式サイトからのご予約は、Airbnb より約5%お得です。</li>
-      <li>ご予約はリクエスト制です。空き状況を確認のうえ、48時間以内にメールでお返事します。</li>
-      <li>Airbnb と同じく、チェックインの5日前までキャンセル無料です（28泊以上は30日前まで）。</li>
-      <li>お支払いはクレジットカードです。リクエストの時点では、お支払いは発生しません。</li>
-    </ul>
-    <div style="border-top:1px solid rgba(255,255,255,0.14); margin-top:40px;">
-
-      <div class="lp-book-row" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,0.14); flex-wrap:wrap;">
-        <div>
-          <h4 style="font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:0.1em; margin:0 0 2px;">8weeks Fujimi</h4>
-          <p style="font-size:0.76rem; color:rgba(255,255,255,0.68); letter-spacing:0.06em; margin:0;">森の中の一棟貸切・グランドピアノ</p>
-        </div>
-        <div class="lp-book-actions">
-          <a class="ds-btn ds-btn-moon ds-btn-sm" href="https://beds24.com/booking2.php?propid=370159&amp;lang=ja&amp;referer=lp-ja-booking" data-book="direct" data-property="fujimi" data-pos="booking">公式サイトで予約する</a>
-          <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeksfujimi" data-book="airbnb" data-property="fujimi" data-pos="booking">Airbnb で予約する</a>
-        </div>
-      </div>
-
-      <div class="lp-book-row" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,0.14); flex-wrap:wrap;">
-        <div>
-          <h4 style="font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:0.1em; margin:0 0 2px;">8weeks Quriu</h4>
-          <p style="font-size:0.76rem; color:rgba(255,255,255,0.68); letter-spacing:0.06em; margin:0;">100m²超のフロア貸切・マウンテンビュー</p>
-        </div>
-        <div class="lp-book-actions">
-          <a class="ds-btn ds-btn-moon ds-btn-sm" href="https://beds24.com/booking2.php?propid=370160&amp;lang=ja&amp;referer=lp-ja-booking" data-book="direct" data-property="quriu" data-pos="booking">公式サイトで予約する</a>
-          <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-quriu" data-book="airbnb" data-property="quriu" data-pos="booking">Airbnb で予約する</a>
-        </div>
-      </div>
-
-      <div class="lp-book-row" style="display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,0.14); flex-wrap:wrap;">
-        <div>
-          <h4 style="font-family:var(--serif); font-weight:500; font-size:1.02rem; letter-spacing:0.1em; margin:0 0 2px;">8weeks Studio</h4>
-          <p style="font-size:0.76rem; color:rgba(255,255,255,0.68); letter-spacing:0.06em; margin:0;">商店街のリノベーションフラット</p>
-        </div>
-        <div class="lp-book-actions">
-          <a class="ds-btn ds-btn-moon ds-btn-sm" href="https://beds24.com/booking2.php?propid=370161&amp;lang=ja&amp;referer=lp-ja-booking" data-book="direct" data-property="studio" data-pos="booking">公式サイトで予約する</a>
-          <a class="lp-cta-sub" href="https://www.airbnb.jp/h/8weeks-studio" data-book="airbnb" data-property="studio" data-pos="booking">Airbnb で予約する</a>
-        </div>
-      </div>
-
-    </div>
-    <p class="lp-book-note">「公式サイトで予約する」を押すと、予約システム Beds24（beds24.com）の予約ページに移動します。</p>
-    <a href="mailto:8weeks.fujimi@gmail.com" class="lp-contact" style="display:block; border:1px solid rgba(255,255,255,0.25); padding:20px 24px; margin-top:32px;">
-      <strong style="display:block; font-size:0.88rem; letter-spacing:0.1em; font-weight:500;">長期滞在・移住体験のご相談</strong>
-      <span style="font-size:0.78rem; color:rgba(255,255,255,0.7); letter-spacing:0.06em;">8weeks.fujimi@gmail.com — ロングステイ・ワーケーションにも対応しています</span>
-    </a>
+  <div class="pf-links">
+    <a href="fujimimachi-hotel.html">富士見町に泊まる</a>
+    <a href="panorama-resort.html">富士見パノラマリゾートの近くに泊まる</a>
+    <a href="https://www.airbnb.jp/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener">周辺のガイド</a>
+    <a href="archive.html">アーカイブ</a>
   </div>
 </section>
 
@@ -879,8 +626,8 @@
     <p style="font-size:0.8rem; letter-spacing:0.1em; color:rgba(255,255,255,0.75); margin-bottom:26px;">八ヶ岳山麓の静かな滞在空間</p>
     <div class="lp-footer-links" style="display:flex; justify-content:center; gap:26px; flex-wrap:wrap; margin-bottom:30px;">
       <a href="#spaces" class="lp-footer-link">Spaces</a>
+      <a href="story.html" class="lp-footer-link">Story</a>
       <a href="gallery.html" class="lp-footer-link">Gallery</a>
-      <a href="#voices" class="lp-footer-link">Voices</a>
       <a href="https://www.airbnb.jp/s/guidebooks?refinement_paths[]=/guidebooks/4547042" target="_blank" rel="noopener" class="lp-footer-link">Location</a>
       <a href="archive.html" class="lp-footer-link">Archive</a>
       <a href="#booking" class="lp-footer-link">Booking</a>
